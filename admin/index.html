@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>لوحة التحكم ‹ القارئ مختار الحاج</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div id="adminbar">
+  <button id="menuToggle" aria-label="القائمة">☰</button>
+  <a class="ab-item brand" href="#dashboard">⚙ <span id="abName">القارئ مختار الحاج</span></a>
+  <a class="ab-item" href="../index.html" target="_blank" rel="noopener">🏠 زيارة الموقع</a>
+  <span class="ab-item" id="dirtyBadge" hidden>● تغييرات غير منشورة</span>
+  <span class="spacer"></span>
+  <button class="ab-item" id="previewBtn">👁 معاينة حيّة</button>
+  <button class="ab-publish" id="publishBtn">نشر التغييرات</button>
+</div>
+<div id="wrap">
+  <nav id="side">
+    <a href="#visual" data-p="visual"><i>🖌</i>المحرر المرئي</a>
+    <a href="#dashboard" data-p="dashboard"><i>📊</i>لوحة المعلومات</a>
+    <div class="sep"></div>
+    <a href="#home" data-p="home"><i>🏠</i>الصفحة الرئيسية</a>
+    <a href="#videos" data-p="videos"><i>🎬</i>المرئيات</a>
+    <a href="#gallery" data-p="gallery"><i>🖼</i>صور القارئ</a>
+    <a href="#adhkar" data-p="adhkar"><i>📿</i>الأذكار والأدعية</a>
+    <a href="#reciters" data-p="reciters"><i>🎙</i>القرّاء والتلاوات</a>
+    <a href="#audio" data-p="audio"><i>🎧</i>الصوتيات (الأساسي)</a>
+    <a href="#settings" data-p="settings"><i>🕌</i>الصلاة والمصحف</a>
+    <a href="#social" data-p="social"><i>🔗</i>منصات التواصل</a>
+    <a href="#download" data-p="download"><i>📱</i>تحميل التطبيق</a>
+    <a href="#about" data-p="about"><i>👤</i>عن القارئ</a>
+    <div class="sep"></div>
+    <a href="#media" data-p="media"><i>🖼</i>الوسائط</a>
+    <a href="#appearance" data-p="appearance"><i>🎨</i>المظهر والألوان</a>
+    <a href="#general" data-p="general"><i>🛠</i>الإعدادات العامة</a>
+    <a href="#connect" data-p="connect"><i>🔑</i>الاتصال بـ GitHub</a>
+  </nav>
+  <main id="content"><div id="panel"></div>
+    <footer id="adminfoot">لوحة تحكم موقع القارئ مختار الحاج • الإصدار 1.1</footer>
+  </main>
+  <aside id="preview" hidden><div class="pv-head"><b>معاينة حيّة</b><span><button data-w="390">📱</button><button data-w="820">💻</button><button id="pvClose">✕</button></span></div><iframe id="pvFrame" title="معاينة"></iframe></aside>
+</div>
+<div id="notices"></div>
+<div id="mediaModal" hidden><div class="mm-box"><div class="mm-head"><b>اختر صورة</b><button id="mmClose">✕</button></div><div id="mmGrid"></div></div></div>
+<script src="admin.js"></script>
+</body>
+</html>
