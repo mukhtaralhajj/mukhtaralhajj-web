@@ -1,0 +1,62 @@
+/* مظهر نعناعي مطابق لتطبيق القارئ مختار الحاج */
+:root{
+  --bg:#F6F5EC; --surface:#FFFFFF; --ink:#12302B; --muted:#6B7F7A;
+  --green:#1F7A68; --green2:#2B8F7A; --gold:#1F7A68; --gold-soft:#CFEFE4; --line:#E2E8E1;
+  --hero1:#12453B; --hero2:#1F7A68; --on-green:#F4FBF8; --mint:#CFEFE4; --mint2:#E3F3EC;
+  --shadow:0 8px 26px rgba(18,48,43,.07); --radius:24px;
+}
+:root[data-theme="dark"]{
+  --bg:#0B1A17; --surface:#12302A; --ink:#EAF5F1; --muted:#9DB8AE;
+  --green:#3FB99C; --green2:#52CBAE; --gold:#52CBAE; --gold-soft:#17423A; --line:#1E4A3F;
+  --hero1:#08130F; --hero2:#12453B; --mint:#12302A; --mint2:#17423A;
+}
+body{font-family:'IBM Plex Sans Arabic','Tajawal',system-ui,sans-serif;font-weight:400}
+.kufi{font-family:'IBM Plex Sans Arabic','Tajawal',sans-serif;font-weight:700}
+h1,h2,h3{font-weight:700}
+/* الشريط العلوي */
+.nav{background:var(--hero1);border-bottom:0}
+.menu a.active,.btn-gold{background:#CFEFE4;color:#12302B}
+.brand img{border-color:#CFEFE4}
+.nav-tools .support-btn{display:inline-flex;align-items:center;gap:6px;background:#CFEFE4;color:#12302B;padding:9px 16px;border-radius:99px;font-weight:700;font-size:15px}
+.nav-tools .support-btn:hover{filter:brightness(1.05)}
+@media(max-width:520px){.nav-tools .support-btn span{display:none}.nav-tools .support-btn{padding:0;width:42px;height:42px;justify-content:center}}
+/* الهيرو الفاتح */
+.hero{background:linear-gradient(180deg,var(--mint),var(--bg));color:var(--ink)}
+.hero::before{opacity:.35}
+.hero-badge{border-color:var(--green);color:var(--green);background:rgba(255,255,255,.7)}
+.hero h1 span{color:var(--green)}
+.hero p.lead{color:var(--muted)}
+.hero .btn-gold{background:var(--green);color:#fff}
+.hero .btn-ghost{border-color:var(--green);color:var(--green)}
+.hero .btn-ghost:hover{background:rgba(31,122,104,.08)}
+.hero .arch img{border-color:#fff}
+.card{border-radius:24px;box-shadow:var(--shadow)}
+.feature:hover{border-color:var(--green)}
+.feature .ic{background:var(--mint);color:var(--green)}
+.page-head{background:linear-gradient(180deg,var(--mint),var(--bg))!important;color:var(--ink)!important}
+.page-head h1,.page-head p{color:var(--ink)!important}
+/* بطاقة آية اليوم (صورة) */
+.ayah-wrap{margin-bottom:22px}
+.ayah-wrap .at{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-weight:700;font-size:20px}
+.ayah-img{width:100%;height:auto;border-radius:26px;box-shadow:var(--shadow);display:block}
+.ayah-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.ayah-acts button,.ayah-acts a{flex:1;min-width:140px;text-align:center;background:var(--mint2);color:var(--green);padding:12px;border-radius:16px;font-weight:700}
+/* الدعم */
+.support-banner{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:linear-gradient(135deg,var(--green),var(--green2));color:#fff;border-radius:26px;padding:22px 26px;margin:24px 0;box-shadow:var(--shadow)}
+.support-banner .sb-t{flex:1;min-width:220px}
+.support-banner h3{font-size:22px;margin-bottom:2px}
+.support-banner p{opacity:.9;font-size:15px}
+.support-banner .btn{background:#fff;color:var(--green)}
+.sp-links{display:grid;gap:12px;margin-top:16px}
+.sp-links a,.sp-acc{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px 20px;font-weight:700}
+.sp-links a{background:var(--green);color:#fff;border-color:var(--green)}
+.sp-acc b{direction:ltr;font-family:monospace;font-size:16px}
+.sp-acc button{background:var(--mint2);color:var(--green);padding:8px 14px;border-radius:12px;font-weight:700}
+/* الإعلانات */
+.ad-slot{margin:26px auto;max-width:1140px;width:92%;min-height:90px;text-align:center}
+.ad-slot small{display:block;color:var(--muted);font-size:12px;margin-bottom:4px}
+.promo{display:flex;gap:16px;align-items:center;background:var(--surface);border:1px dashed var(--green);border-radius:22px;padding:16px;margin:20px 0}
+.promo img{width:120px;height:80px;object-fit:cover;border-radius:14px}
+.promo small{color:var(--muted)}
+footer{background:var(--hero1)}
+@media(max-width:520px){.brand span{font-size:15px;white-space:nowrap}.brand img{width:36px;height:36px}.nav .container{gap:8px}.nav-tools{gap:6px}.icon-btn{width:38px;height:38px}}
