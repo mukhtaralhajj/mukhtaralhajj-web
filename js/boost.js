@@ -71,6 +71,19 @@ pages.support = () => {
     <div class="ayah-acts"><a href="https://wa.me/?text=${msg}" target="_blank" rel="noopener noreferrer">واتساب</a><a href="https://t.me/share/url?url=${encodeURIComponent(url)}&text=${msg}" target="_blank" rel="noopener noreferrer">تيليجرام</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}" target="_blank" rel="noopener noreferrer">فيسبوك</a><button data-copy="${esc(url)}">نسخ الرابط</button></div>
     <p style="margin-top:20px;color:var(--muted);font-size:14px">كما أن الإعلانات الظاهرة في الموقع (إن وُجدت) تساعد في تغطية تكاليف الاستضافة والتطوير.</p>`);
 };
+pages.privacy = () => {
+  const em = (SITE.contact || {}).email || '';
+  view.innerHTML = hd('سياسة الخصوصية', 'آخر تحديث: ديسمبر 2026') + wrap(`<div class="card" style="line-height:2.1">
+  <p>نحترم خصوصيتك. يوضح هذا النص كيف يتعامل موقع وتطبيق «القارئ مختار الحاج» مع بياناتك.</p>
+  <h3 class="kufi" style="margin-top:14px">ما الذي نجمعه؟</h3>
+  <p>لا نطلب منك تسجيل حساب ولا نجمع اسمك أو بريدك. يُستخدم موقعك الجغرافي (بإذنك) على جهازك فقط لحساب مواقيت الصلاة واتجاه القبلة، ولا يُرسل إلى خوادمنا. تُحفظ تفضيلاتك (العلامات المرجعية، آخر قراءة، الإعدادات) على جهازك فقط.</p>
+  <h3 class="kufi" style="margin-top:14px">الإشعارات</h3>
+  <p>إشعارات الأذان محلية على جهازك، ويمكنك إيقافها في أي وقت من الإعدادات.</p>
+  <h3 class="kufi" style="margin-top:14px">الإعلانات والخدمات الخارجية</h3>
+  <p>قد يعرض الموقع إعلانات Google AdSense، وقد تستخدم ملفات تعريف الارتباط لعرض إعلانات مناسبة. يمكنك إدارة ذلك من إعدادات إعلانات Google. كما نعرض فيديوهات يوتيوب وصوتيات من خوادم خارجية خاضعة لسياساتها.</p>
+  <h3 class="kufi" style="margin-top:14px">تواصل معنا</h3>
+  <p>لأي استفسار: ${em ? esc(em) : 'عبر صفحة «تواصل معنا» في الموقع'}.</p></div>`);
+};
 /* بانر الدعم في الرئيسية */
 const oldHome = pages.home;
 pages.home = async function () {
@@ -106,5 +119,5 @@ const mo = new MutationObserver(() => { clearTimeout(mo.t); mo.t = setTimeout(()
 mo.observe(document.getElementById('view'), { childList: true });
 /* رابط الدعم في القائمة الجانبية والتذييل */
 const ft = document.querySelector('footer .container div:last-child');
-if (ft) ft.insertAdjacentHTML('beforeend', '<br><a href="#/support" style="color:#CFEFE4;font-weight:700">❤ ادعم الموقع</a>');
+if (ft) ft.insertAdjacentHTML('beforeend', '<br><a href="#/support" style="color:#CFEFE4;font-weight:700">❤ ادعم الموقع</a> • <a href="#/privacy" style="color:#CFEFE4">سياسة الخصوصية</a>');
 })();
