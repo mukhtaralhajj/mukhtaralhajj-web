@@ -128,6 +128,7 @@ function repeater(path, o) {
     `<button class="btn primary" data-act="add" data-path="${path}" data-kind="${o.kind}">＋ ${o.addLabel}</button>`;
 }
 const NEW = {
+  i18n: () => ({ ar: '', en: '', id: '' }),
   feature: () => ({ route: 'quran', icon: '⭐', title: 'قسم جديد', text: 'وصف القسم' }),
   dua: () => ({ title: 'دعاء', text: '' }),
   video: () => ({ url: '', title: '', category: 'تلاوات' }),
@@ -226,6 +227,15 @@ P.support = () => `<h1>الدعم والإعلانات</h1><p class="lead">تت�
     <div class="grid2">${field('معرّف وحدة البانر - أندرويد', 'appAds.androidBanner', { ltr: true, ph: 'ca-app-pub-1234567890123456/1234567890' })}${field('معرّف وحدة البانر - آيفون', 'appAds.iosBanner', { ltr: true, ph: 'ca-app-pub-1234567890123456/1234567890' })}</div>
     <div class="hint">لا تضغط على إعلاناتك الحقيقية بنفسك أبدًا فقد يوقف AdMob حسابك.</div>`)}
   ${box('إعلان برعاية (يدوي)', `<p class="lead">إن اتفقت مع جهة تريد الإعلان لديك مباشرة، ضع بياناتها هنا ويظهر في الرئيسية.</p>${field('العنوان', 'promo.title')}${field('النص', 'promo.text')}${field('الصورة', 'promo.img', { type: 'image' })}${field('رابط الإعلان', 'promo.url', { type: 'url' })}`)}`;
+P.lang = () => {
+  const items = getP(cfg, 'i18n.items') || [];
+  return `<h1>اللغات والترجمة</h1><p class="lead">تتحكم هنا باللغات التي تظهر في أيقونة اللغة بالتطبيق والموقع، وبنصوص الواجهة المترجمة. تصل التعديلات للتطبيق تلقائيًا عند فتحه. ترجمة الآيات تحت كل آية مدمجة في التطبيق (Saheeh International للإنجليزية، ووزارة الشؤون الدينية الإندونيسية للإندونيسية) ولا تحتاج تعديلًا.</p>
+  ${box('اللغات المفعّلة', `<div class="grid2">${sel('English (الإنجليزية)', 'i18n.enabled.en', [['on', 'مفعّلة'], ['off', 'متوقفة']])}${sel('Bahasa Indonesia (الإندونيسية)', 'i18n.enabled.id', [['on', 'مفعّلة'], ['off', 'متوقفة']])}</div>${sel('ترجمة الآيات تحت كل آية (في التطبيق)', 'i18n.verses', [['on', 'مفعّلة'], ['off', 'متوقفة']], 'العربية متاحة دائمًا ولا يمكن إيقافها.')}`)}
+  ${box('نصوص الواجهة (' + items.length + ')', `<p class="lead">النص العربي على اليمين، وتكتب الترجمة في الخانتين. اترك الخانة فارغة ليبقى النص العربي. لإضافة نص جديد اضغط «إضافة نص».</p>
+  <div style="overflow:auto;max-height:560px"><table style="width:100%;border-collapse:collapse"><thead><tr><th style="text-align:right;padding:6px">العربية</th><th style="padding:6px">English</th><th style="padding:6px">Indonesia</th><th></th></tr></thead><tbody>
+  ${items.map((r, i) => `<tr style="border-top:1px solid #ddd"><td style="padding:4px"><input type="text" data-path="i18n.items.${i}.ar" value="${esc(r.ar || '')}"></td><td style="padding:4px"><input type="text" dir="ltr" data-path="i18n.items.${i}.en" value="${esc(r.en || '')}"></td><td style="padding:4px"><input type="text" dir="ltr" data-path="i18n.items.${i}.id" value="${esc(r.id || '')}"></td><td><button class="btn sm danger" data-act="del" data-path="i18n.items" data-i="${i}">حذف</button></td></tr>`).join('')}
+  </tbody></table></div><button class="btn primary" style="margin-top:10px" data-act="add" data-path="i18n.items" data-kind="i18n">＋ إضافة نص</button>`)}`;
+};
 P.social = () => `<h1>منصات التواصل</h1><p class="lead">الروابط التي تظهر في الرئيسية وصفحة «عن القارئ».</p>
   ${box('العناوين', `<div class="grid2">${field('عنوان القسم', 'socialTitle')}${field('الوصف', 'socialSub')}</div>`)}
   ${repeater('social', { kind: 'social', addLabel: 'إضافة منصة', title: (s) => `${s.i} ${s.t}`,
