@@ -1,6 +1,14 @@
 /* القرآن الكريم: قائمة الأقسام + الآيات + التفسير + الإعراب + الروايات + تراجم بكل اللغات */
 (function () {
 const oldQuran = pages.quran;
+/* عند الضغط على رابط آية/سورة من أي صفحة (غير القارئ) نحفظ تلك الصفحة للعودة إليها */
+document.addEventListener('click', (e) => {
+  const l = e.target.closest && e.target.closest('a[href^="#/quran/"]'); if (!l) return;
+  if (!/^#\/quran\/\d+/.test(l.getAttribute('href'))) return;
+  const cur = location.hash || '#/home';
+  if (/^#\/quran\/\d+/.test(cur)) return;
+  try { sessionStorage.setItem('rdBack', cur); } catch {}
+}, true);
 const CDN = (repo, path) => [`https://cdn.jsdelivr.net/gh/${repo}/${path}`, `https://raw.githubusercontent.com/${repo.replace('@', '/')}/${path}`];
 const getJ = async (urls) => { let last; for (const u of urls) { try { const r = await fetch(u); if (!r.ok) throw new Error(r.status); return await r.json(); } catch (e) { last = e; } } throw last; };
 const norm = (s) => String(s || '').replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي');
@@ -10,6 +18,7 @@ const SECTIONS = [
   ['سور القرآن', '١١٤ سورة', '📖', '#/quran/surahs'], ['أجزاء القرآن', '٣٠ جزءًا', '📚', '#/quran/juz'], ['آيات القرآن', 'بحث في الآيات والانتقال إلى آية', '🔎', '#/quran/ayat'],
   ['أحزاب القرآن', '٦٠ حزبًا وأرباعها', '🧩', '#/quran/hizb'], ['تفسير القرآن بكل اللغات', '٣٤ لغة وعشرات التفاسير', '🏛', '#/quran/tafsir'], ['تراجم القرآن بكل اللغات', '٩٨ لغة تحت كل آية', '🌍', '#/quran/trans'],
   ['إعراب القرآن', 'كتب إعراب القرآن', '✍', '#/quran/irab'], ['روايات القرآن', 'ورش • قالون • الدوري • السوسي • البزي • قنبل • شعبة', '📜', '#/quran/riwayat'],
+  ['المصحف PDF', '٢٤ مصحفًا وتراجم PDF', '📄', '#/quran/pdf'],
   ['فضائل سور القرآن', 'قريبًا', '🎖', '#/quran/fadail'], ['مواضيع الآيات', 'قريبًا', '🗂', '#/quran/topics'],
 ];
 const css = document.createElement('style');
@@ -88,12 +97,27 @@ async function transPage() {
   draw(); $('#tq').oninput = (e) => draw(e.target.value);
   $('#tg').onclick = (e) => { const a = e.target.closest('[data-tv]'); if (!a) return; try { localStorage.setItem('vtr', a.dataset.tv); } catch {} };
 }
+async function pdfPage() {
+  const D = await fetch('data/pdfs.json').then((r) => r.json());
+  const link = (t, sub, u) => `<a class="qh-card" href="${esc(u)}" target="_blank" rel="noopener noreferrer"><span class="ic">📄</span><span><b>${esc(t)}</b>${sub ? `<small>${esc(sub)}</small>` : ''}</span></a>`;
+  view.innerHTML = hd('المصحف PDF', 'مصاحف وتراجم بصيغة PDF للتحميل') + box(`
+    <p style="margin-bottom:12px;line-height:2">الروابط تفتح صفحة التحميل في موقع <b>${esc(D.src)}</b>، وحقوق الملفات لأصحابها (مجمع الملك فهد، وزارات الأوقاف وغيرها). نحن لا نستضيف الملفات، ونضع الروابط للتيسير فقط.</p>
+    <h3 class="kufi" style="margin:16px 0 10px">المصاحف (${ad(D.mus.length)})</h3><div class="qh-grid">${D.mus.map((x) => link(x.t, '', x.u)).join('')}</div>
+    <h3 class="kufi" style="margin:24px 0 10px">تراجم القرآن PDF (${ad(D.tr.length)})</h3><div class="qh-grid">${D.tr.map((x) => link('ترجمة ' + x.l, x.n, x.u)).join('')}</div>`);
+}
 const soon = (t) => () => { view.innerHTML = hd(t, '') + box('<div class="qh-text" style="text-align:center;padding:40px">هذا القسم قيد الإعداد وسيُضاف قريبًا بإذن الله.</div>'); };
 
 pages.quran = async function (arg, arg2) {
   if (!arg) return hub();
-  if (/^\d+$/.test(String(arg))) return oldQuran.call(this, arg, arg2);
-  const m = { surahs: () => listTab('s'), juz: () => listTab('j'), hizb: hizbPage, ayat: ayatPage, tafsir: () => tafsirPage('tafsir'), irab: () => tafsirPage('irab'), riwayat: riwayatPage, trans: transPage, fadail: soon('فضائل سور القرآن'), topics: soon('مواضيع الآيات') };
+  if (/^\d+$/.test(String(arg))) {
+    /* تذكّر الصفحة التي جاء منها القارئ (العلامات/البحث/الرئيسية...) ليعود إليها بدل البداية */
+    const r = await oldQuran.call(this, arg, arg2);
+    let back = ''; try { back = sessionStorage.getItem('rdBack') || ''; } catch {}
+    const a = document.querySelector('.mq-read .back');
+    if (a && back && back !== location.hash) { a.href = back; a.textContent = /bookmarks/.test(back) ? 'عودة إلى علاماتي' : 'عودة'; }
+    return r;
+  }
+  const m = { surahs: () => listTab('s'), juz: () => listTab('j'), hizb: hizbPage, ayat: ayatPage, tafsir: () => tafsirPage('tafsir'), irab: () => tafsirPage('irab'), riwayat: riwayatPage, pdf: pdfPage, trans: transPage, fadail: soon('فضائل سور القرآن'), topics: soon('مواضيع الآيات') };
   return (m[arg] || hub)();
 };
 })();
