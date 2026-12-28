@@ -12,7 +12,7 @@
   },
   "nav": {
     "home": "الرئيسية",
-    "quran": "المصحف",
+    "quran": "القرآن الكريم",
     "audio": "مصحف Mp3",
     "videos": "المرئيات",
     "prayer": "الصلاة والقبلة",
@@ -1923,6 +1923,121 @@
         "ar": "القائمة الرئيسية",
         "en": "Main menu",
         "id": "Menu utama"
+      },
+      {
+        "ar": "ترجمة الآيات:",
+        "en": "Verse translation:",
+        "id": "Terjemahan ayat:"
+      },
+      {
+        "ar": "بدون ترجمة",
+        "en": "No translation",
+        "id": "Tanpa terjemahan"
+      },
+      {
+        "ar": "ترجمة الآيات",
+        "en": "Verse translation",
+        "id": "Terjemahan ayat"
+      },
+      {
+        "ar": "ترجمة الآيات تحت كل آية",
+        "en": "Translation under each verse",
+        "id": "Terjemahan di bawah setiap ayat"
+      },
+      {
+        "ar": "حسب لغة الواجهة",
+        "en": "Same as app language",
+        "id": "Sesuai bahasa aplikasi"
+      },
+      {
+        "ar": "التفاسير",
+        "en": "Tafsir Books",
+        "id": "Kitab Tafsir"
+      },
+      {
+        "ar": "الروايات",
+        "en": "Riwayat (Readings)",
+        "id": "Riwayat (Qiraat)"
+      },
+      {
+        "ar": "روايات القرآن",
+        "en": "Quran Riwayat",
+        "id": "Riwayat Al-Quran"
+      },
+      {
+        "ar": "سور القرآن",
+        "en": "Surahs of the Quran",
+        "id": "Surah Al-Quran"
+      },
+      {
+        "ar": "أجزاء القرآن",
+        "en": "Juz of the Quran",
+        "id": "Juz Al-Quran"
+      },
+      {
+        "ar": "آيات القرآن",
+        "en": "Verses of the Quran",
+        "id": "Ayat Al-Quran"
+      },
+      {
+        "ar": "أحزاب القرآن",
+        "en": "Hizb of the Quran",
+        "id": "Hizb Al-Quran"
+      },
+      {
+        "ar": "تفسير القرآن بكل اللغات",
+        "en": "Quran Tafsir in all languages",
+        "id": "Tafsir Al-Quran dalam semua bahasa"
+      },
+      {
+        "ar": "تراجم القرآن بكل اللغات",
+        "en": "Quran translations in all languages",
+        "id": "Terjemahan Al-Quran dalam semua bahasa"
+      },
+      {
+        "ar": "إعراب القرآن",
+        "en": "Quran Grammar (I'rab)",
+        "id": "I'rab Al-Quran"
+      },
+      {
+        "ar": "فضائل سور القرآن",
+        "en": "Virtues of the Surahs",
+        "id": "Keutamaan Surah Al-Quran"
+      },
+      {
+        "ar": "مواضيع الآيات",
+        "en": "Topics of the Verses",
+        "id": "Topik Ayat"
+      },
+      {
+        "ar": "اذهب",
+        "en": "Go",
+        "id": "Pergi"
+      },
+      {
+        "ar": "اللغة",
+        "en": "Language",
+        "id": "Bahasa"
+      },
+      {
+        "ar": "الكتاب",
+        "en": "Book",
+        "id": "Kitab"
+      },
+      {
+        "ar": "السورة",
+        "en": "Surah",
+        "id": "Surah"
+      },
+      {
+        "ar": "الرواية",
+        "en": "Riwayah",
+        "id": "Riwayah"
+      },
+      {
+        "ar": "جارٍ التحميل…",
+        "en": "Loading…",
+        "id": "Memuat…"
       }
     ]
   }
