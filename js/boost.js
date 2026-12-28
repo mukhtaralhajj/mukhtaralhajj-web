@@ -79,14 +79,21 @@ pages.privacy = async () => {
   `<h3 class="kufi" style="margin-top:14px">تواصل معنا</h3><p>لأي استفسار عن الخصوصية: ${em ? `<a href="mailto:${esc(em)}">${esc(em)}</a>` : 'عبر صفحة «تواصل معنا» في الموقع'}.</p>
   <h3 class="kufi" style="margin-top:14px">إعلانات الموقع</h3><p>قد يعرض الموقع إعلانات Google AdSense وقد تستخدم ملفات تعريف الارتباط. يمكنك إدارتها من إعدادات إعلانات Google.</p></div>`);
 };
+(() => { const st = document.createElement('style'); st.textContent = '.promo-banner{display:block;margin:0 auto 22px;max-width:1200px;text-decoration:none;border-radius:16px;overflow:hidden;border:1px solid rgba(0,0,0,.12);background:#fff;box-shadow:0 4px 18px rgba(0,0,0,.08)}.promo-banner small{display:block;padding:4px 14px;font-size:12px;color:#777;background:#fafafa}.promo-banner img{display:block;width:100%;height:auto}'; document.head.appendChild(st); })();
 /* بانر الدعم في الرئيسية */
+const promoHtml = (pr) => {
+  return `${okUrl(pr.url) ? (pr.img && pr.layout !== 'card'
+    ? `<a class="promo-banner" href="${esc(okUrl(pr.url))}" target="_blank" rel="sponsored noopener noreferrer" aria-label="${esc(pr.title || 'إعلان برعاية')}"><small>إعلان برعاية</small><img src="${esc(pr.img)}" alt="${esc(pr.title || 'إعلان')}" loading="lazy"></a>`
+    : `<a class="promo" href="${esc(okUrl(pr.url))}" target="_blank" rel="sponsored noopener noreferrer">${okUrl(pr.img) || /^img\//.test(pr.img || '') ? `<img src="${esc(pr.img)}" alt="">` : ''}<div><small>إعلان برعاية</small><h3>${esc(pr.title || '')}</h3><p>${esc(pr.text || '')}</p></div></a>`) : ''}`;
+};
 const oldHome = pages.home;
 pages.home = async function () {
   await oldHome.apply(this, arguments);
   const d = { ...supportDefaults, ...S() };
   const host = $('#dailyBox'); if (!host) return;
   const pr = SITE.promo || {};
-  host.insertAdjacentHTML('afterend', `<div class="support-banner"><div class="sb-t"><h3 class="kufi">❤ ${esc(d.title)}</h3><p>تبرّع أو شارك الموقع صدقةً جارية</p></div><a class="btn" href="#/support">ادعم الآن</a></div>${okUrl(pr.url) ? `<a class="promo" href="${esc(okUrl(pr.url))}" target="_blank" rel="sponsored noopener noreferrer">${okUrl(pr.img) || /^img\//.test(pr.img || '') ? `<img src="${esc(pr.img)}" alt="">` : ''}<div><small>إعلان برعاية</small><h3>${esc(pr.title || '')}</h3><p>${esc(pr.text || '')}</p></div></a>` : ''}`);
+  const feat = view.querySelector('section.block'); const ph = promoHtml(pr); if (feat && ph.trim()) feat.insertAdjacentHTML('beforebegin', `<div class="container" style="padding-top:18px">${ph}</div>`);
+  host.insertAdjacentHTML('afterend', `<div class="support-banner"><div class="sb-t"><h3 class="kufi">❤ ${esc(d.title)}</h3><p>تبرّع أو شارك الموقع صدقةً جارية</p></div><a class="btn" href="#/support">ادعم الآن</a></div>`);
 };
 
 /* ---------- إعلانات Google AdSense (تُفعَّل من لوحة التحكم) ---------- */
