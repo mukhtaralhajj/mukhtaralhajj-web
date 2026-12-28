@@ -104,10 +104,8 @@ function placeAds() {
   const r = (location.hash.replace(/^#\//, '').split('/')[0]) || 'home';
   if (['audio', 'support', 'contact', 'suggest'].includes(r)) return;
   const mk = () => { const d = document.createElement('div'); d.className = 'ad-slot'; d.innerHTML = `<small>إعلان</small><ins class="adsbygoogle" style="display:block" data-ad-client="${A.client}" ${slot ? `data-ad-slot="${slot}"` : ''} data-ad-format="auto" data-full-width-responsive="true"></ins>`; return d; };
-  const a = mk(); v.appendChild(a);
-  const mid = v.querySelector('.prayer-strip') || v.querySelector('.page-head');
-  const b = mid ? mk() : null; if (mid) mid.after(b);
-  [a, b].filter(Boolean).forEach(() => { try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch {} });
+  const a = mk(); v.appendChild(a); /* إعلان واحد فقط في أسفل كل صفحة (بما فيها الرئيسية) */
+  try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch {}
 }
 adsInit();
 const mo = new MutationObserver(() => { clearTimeout(mo.t); mo.t = setTimeout(() => { adsInit(); placeAds(); }, 600); });
