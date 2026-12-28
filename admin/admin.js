@@ -242,7 +242,7 @@ P.social = () => `<h1>منصات التواصل</h1><p class="lead">الرواب
     fields: (p) => `<div class="grid2">${field('اسم المنصة', p + '.t')}${field('الرمز', p + '.i', { hint: 'حرف أو إيموجي' })}</div>${field('الرابط', p + '.u', { type: 'url' })}${field('اللون', p + '.c', { type: 'color' })}` })}`;
 
 P.download = () => `<h1>تحميل التطبيق</h1><p class="lead">روابط المتجرين ونصوص صفحة التحميل. اترك الرابط فارغًا ليظهر «قريبًا».</p>
-  ${box('روابط المتاجر', `${field('رابط App Store (آيفون)', 'download.appStoreUrl', { type: 'url', ph: 'https://apps.apple.com/...' })}${field('رابط Google Play (أندرويد)', 'download.playStoreUrl', { type: 'url', ph: 'https://play.google.com/store/apps/details?id=...' })}${field('رابط ملف APK مباشر (اختياري)', 'download.apkUrl', { type: 'url' })}`)}
+  ${box('روابط المتاجر', `${field('رابط App Store (آيفون)', 'download.appStoreUrl', { type: 'url', ph: 'https://apps.apple.com/...' })}${field('رابط Google Play (أندرويد)', 'download.playStoreUrl', { type: 'url', ph: 'https://play.google.com/store/apps/details?id=...' })}${field('رابط ملف APK مباشر (يظهر زر «حمّل ملف APK»)', 'download.apkUrl', { type: 'url', ph: 'https://files.mukhtaralhajj.com/mukhtar-alhaj.apk' })}`)}
   ${box('نصوص صفحة التحميل', `${field('العنوان', 'download.pageTitle')}${field('النص', 'download.pageText', { type: 'textarea' })}`)}`;
 
 P.about = () => `<h1>عن القارئ</h1><p class="lead">محتوى صفحة «عن القارئ».</p>

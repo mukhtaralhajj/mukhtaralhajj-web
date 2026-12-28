@@ -630,10 +630,10 @@
   },
   "appAds": {
     "enabled": "on",
-    "test": "on",
+    "test": "off",
     "home": "on",
     "more": "on",
-    "androidBanner": "",
+    "androidBanner": "ca-app-pub-3194278662926819/3122819213",
     "iosBanner": ""
   },
   "i18n": {

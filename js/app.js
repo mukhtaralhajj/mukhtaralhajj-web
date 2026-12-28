@@ -195,7 +195,10 @@ function storeButtons() {
   const b = (url, ico, small, big) => url
     ? `<a class="store" href="${esc(safeUrl(url))}" target="_blank" rel="noopener noreferrer"><span class="big">${ico}</span><span><small>${small}</small><b>${big}</b></span></a>`
     : `<span class="store soon"><span class="big">${ico}</span><span><small>قريبًا على</small><b>${big}</b></span></span>`;
-  return b(CONFIG.appStoreUrl, '', 'حمّله من', 'App Store') + b(CONFIG.playStoreUrl, '▶', 'احصل عليه من', 'Google Play');
+  const apk = CONFIG.apkUrl
+    ? `<a class="store" href="${esc(safeUrl(CONFIG.apkUrl))}" rel="noopener noreferrer" download><span class="big">⬇</span><span><small>أندرويد — تثبيت مباشر</small><b>حمّل ملف APK</b></span></a>`
+    : `<span class="store soon"><span class="big">⬇</span><span><small>قريبًا</small><b>ملف APK</b></span></span>`;
+  return b(CONFIG.appStoreUrl, '', 'حمّله من', 'App Store') + b(CONFIG.playStoreUrl, '▶', 'احصل عليه من', 'Google Play') + apk;
 }
 
 pages.home = async () => {
@@ -544,7 +547,7 @@ pages.download = () => {
     <div><h2 class="kufi"${E('download.pageTitle')}>${esc((SITE.download || {}).pageTitle || '')}</h2>
       <p${E('download.pageText')}>${esc((SITE.download || {}).pageText || '')}</p>
       <div class="stores">${storeButtons()}</div>
-      ${CONFIG.apkUrl ? `<p style="margin-top:18px"><a class="btn btn-ghost" href="${esc(safeUrl(CONFIG.apkUrl))}" rel="noopener noreferrer">تحميل ملف APK مباشرة</a></p>` : ''}
+      ${CONFIG.apkUrl ? '<p style="margin-top:14px;opacity:.85;font-size:15px;line-height:1.9">لتثبيت ملف APK على أندرويد: حمّل الملف وافتحه، وإن طُلب منك فاسمح بالتثبيت من هذا المصدر. النسخة للأندرويد فقط، ومتوفرة حتى تُنشر النسخ الرسمية في المتاجر.</p>' : ''}
       <p style="margin-top:18px;opacity:.8;font-size:15px">الإصدار ${CONFIG.version} — الإصدار الأول</p></div>
     <div class="phone"><div class="ph-h"></div><div class="ph-b"></div><div class="ph-b"></div><div class="ph-b"></div><div class="ph-b"></div></div>
   </div></section>
