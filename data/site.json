@@ -1,2053 +1,2053 @@
 {
-  "general": {
-    "siteName": "القارئ مختار الحاج",
-    "pageTitle": "القارئ مختار الحاج | المصحف والتلاوات والأذكار وأوقات الصلاة",
-    "version": "1.0.0",
-    "audioBase": "https://archive.org/download/cvxcb0623bbb",
-    "logo": "img/reciter.jpg",
-    "siteNameEn": "Sheikh Mokhtar Al-Hag",
-    "mainReciter": "القارئ مختار الحاج",
-    "mainReciterImg": "img/reciter.jpg",
-    "homeLogo": "img/logo.jpg"
+ "general": {
+  "siteName": "القارئ مختار الحاج",
+  "pageTitle": "القارئ مختار الحاج | المصحف والتلاوات والأذكار وأوقات الصلاة",
+  "version": "1.0.0",
+  "audioBase": "https://archive.org/download/cvxcb0623bbb",
+  "logo": "img/reciter.jpg",
+  "siteNameEn": "Sheikh Mokhtar Al-Hag",
+  "mainReciter": "القارئ مختار الحاج",
+  "mainReciterImg": "img/reciter.jpg",
+  "homeLogo": "img/logo.jpg"
+ },
+ "nav": {
+  "home": "الرئيسية",
+  "quran": "القرآن الكريم",
+  "audio": "مصحف Mp3",
+  "videos": "المرئيات",
+  "prayer": "الصلاة والقبلة",
+  "adhkar": "الأذكار",
+  "library": "المكتبة الإسلامية",
+  "download": "تحميل التطبيق",
+  "gallery": "صور القارئ",
+  "corner": "ركن القارئ",
+  "about": "عن القارئ"
+ },
+ "theme": {
+  "light": {
+   "bg": "#F6F1E4",
+   "surface": "#FFFDF7",
+   "ink": "#1B2E22",
+   "muted": "#5E6F63",
+   "green": "#1F5A3D",
+   "green2": "#2F7A52",
+   "gold": "#B8923A",
+   "goldSoft": "#E9D9A8",
+   "line": "#E2D6B8",
+   "hero1": "#123B29",
+   "hero2": "#1F5A3D"
   },
-  "nav": {
-    "home": "الرئيسية",
-    "quran": "القرآن الكريم",
-    "audio": "مصحف Mp3",
-    "videos": "المرئيات",
-    "prayer": "الصلاة والقبلة",
-    "adhkar": "الأذكار",
-    "library": "المكتبة الإسلامية",
-    "download": "تحميل التطبيق",
-    "gallery": "صور القارئ",
-    "corner": "ركن القارئ",
-    "about": "عن القارئ"
-  },
-  "theme": {
-    "light": {
-      "bg": "#F6F1E4",
-      "surface": "#FFFDF7",
-      "ink": "#1B2E22",
-      "muted": "#5E6F63",
-      "green": "#1F5A3D",
-      "green2": "#2F7A52",
-      "gold": "#B8923A",
-      "goldSoft": "#E9D9A8",
-      "line": "#E2D6B8",
-      "hero1": "#123B29",
-      "hero2": "#1F5A3D"
-    },
-    "dark": {
-      "bg": "#0C1A13",
-      "surface": "#13271D",
-      "ink": "#F1EBD8",
-      "muted": "#A5B8AA",
-      "green": "#3C9468",
-      "green2": "#4FB07C",
-      "gold": "#D9B45B",
-      "goldSoft": "#3B3418",
-      "line": "#25402F",
-      "hero1": "#08140E",
-      "hero2": "#12301F"
-    }
-  },
-  "hero": {
-    "badge": "☪ القارئ مختار الحاج",
-    "title1": "القرآن الكريم",
-    "title2": "بصوت",
-    "title3": "القارئ مختار الحاج",
-    "lead": "مصحف مكتوب كامل، تلاوات صوتية ومرئية، أوقات الصلاة واتجاه القبلة، وأذكار وأدعية — كل ذلك في مكان واحد.",
-    "btn1": "حمّل التطبيق",
-    "btn2": "استمع الآن",
-    "image": "img/reciter.jpg"
-  },
-  "featuresTitle": "أقسام الموقع والتطبيق",
-  "featuresSub": "كل ما تحتاجه في رحلتك مع كتاب الله",
-  "features": [
-    {
-      "route": "quran",
-      "icon": "📖",
-      "title": "المصحف المكتوب",
-      "text": "المصحف الكامل بخط المصحف العثماني مع بحث وتكبير للخط."
-    },
-    {
-      "route": "audio",
-      "icon": "🎧",
-      "title": "مصحف Mp3",
-      "text": "المصحف كاملًا بصوت القارئ مختار الحاج، من الفاتحة إلى الناس بالترتيب."
-    },
-    {
-      "route": "videos",
-      "icon": "🎬",
-      "title": "المرئيات",
-      "text": "تلاوات مرئية مختارة تُشغَّل مباشرة داخل الموقع."
-    },
-    {
-      "route": "prayer",
-      "icon": "🕌",
-      "title": "الصلاة والقبلة",
-      "text": "أوقات الصلاة بحسب موقعك مع العدّ التنازلي وبوصلة القبلة."
-    },
-    {
-      "route": "adhkar",
-      "icon": "📿",
-      "title": "الأذكار والأدعية",
-      "text": "أذكار الصباح والمساء والنوم وأدعية من القرآن والسنة مع سبحة إلكترونية."
-    },
-    {
-      "route": "download",
-      "icon": "📱",
-      "title": "تحميل التطبيق",
-      "text": "نسخة للآيفون والأندرويد للاستماع في أي وقت."
-    },
-    {
-      "route": "library",
-      "icon": "📚",
-      "title": "المكتبة الإسلامية",
-      "text": "أسماء الله الحسنى، الأربعون النووية، قصص الأنبياء، السيرة، الأحكام، الزكاة والتقويم الهجري."
-    },
-    {
-      "route": "asma",
-      "icon": "✨",
-      "title": "أسماء الله الحسنى",
-      "text": "الأسماء التسعة والتسعون مع معنى كل اسم، ومشاركتها كصور جميلة."
-    },
-    {
-      "route": "arbaeen",
-      "icon": "📜",
-      "title": "الأربعون النووية",
-      "text": "اثنان وأربعون حديثًا جامعًا مشكولة مع المصدر والفائدة."
-    },
-    {
-      "route": "khatma",
-      "icon": "🗓️",
-      "title": "ختمة القرآن",
-      "text": "حدّد مدة ختمتك فنقسّم لك الورد اليومي ونتابع تقدمك."
-    },
-    {
-      "route": "calendar",
-      "icon": "🌙",
-      "title": "التقويم الهجري",
-      "text": "تاريخ اليوم الهجري والمناسبات الإسلامية القادمة."
-    },
-    {
-      "route": "corner",
-      "icon": "🎙️",
-      "title": "ركن القارئ",
-      "text": "تلاوات مختارة، الأمسيات القادمة، أخبار القارئ، الدروس والخطب."
-    }
-  ],
-  "duas": [
-    {
-      "title": "دعاء (من القرآن)",
-      "text": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ"
-    },
-    {
-      "title": "دعاء (من القرآن)",
-      "text": "رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي"
-    },
-    {
-      "title": "دعاء (من القرآن)",
-      "text": "رَبِّ زِدْنِي عِلْمًا"
-    },
-    {
-      "title": "دعاء (من القرآن)",
-      "text": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ الْوَهَّابُ"
-    },
-    {
-      "title": "دعاء (نبوي)",
-      "text": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي"
-    },
-    {
-      "title": "دعاء (نبوي)",
-      "text": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ"
-    },
-    {
-      "title": "دعاء (نبوي)",
-      "text": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ"
-    }
-  ],
-  "download": {
-    "title": "حمّل التطبيق الآن",
-    "text": "استمع للمصحف كاملًا واقرأ وتابع أوقات الصلاة من هاتفك.",
-    "pageTitle": "القرآن في جيبك",
-    "pageText": "مصحف كامل، تلاوات بصوت القارئ مختار الحاج، أوقات الصلاة والقبلة، والأذكار — تعمل على هاتفك بسهولة.",
-    "appStoreUrl": "",
-    "playStoreUrl": "",
-    "apkUrl": ""
-  },
-  "socialTitle": "منصات القارئ",
-  "socialSub": "تابع جديد التلاوات على منصاتك المفضلة",
-  "social": [
-    {
-      "t": "يوتيوب",
-      "u": "https://www.youtube.com/@mukhtaralhajj",
-      "c": "#FF0000",
-      "i": "▶"
-    },
-    {
-      "t": "إنستغرام",
-      "u": "https://www.instagram.com/mukhtaralhajj",
-      "c": "#E1306C",
-      "i": "◎"
-    },
-    {
-      "t": "فيسبوك",
-      "u": "https://www.facebook.com/mukhtar.alhajj.2026",
-      "c": "#1877F2",
-      "i": "f"
-    },
-    {
-      "t": "يوتيوب ميوزك",
-      "u": "https://music.youtube.com/channel/UCncjXo_Q57MTpu4wYAISDww",
-      "c": "#FF4E45",
-      "i": "♫"
-    },
-    {
-      "t": "سبوتيفاي",
-      "u": "https://open.spotify.com/intl-ar/artist/7ATHPwYtWF5Zqf7k6jr4Xk",
-      "c": "#1DB954",
-      "i": "♪"
-    },
-    {
-      "t": "أنغامي",
-      "u": "https://play.anghami.com/artist/16685783",
-      "c": "#A238FF",
-      "i": "♬"
-    },
-    {
-      "t": "أبل ميوزك",
-      "u": "https://music.apple.com/us/artist/mukhtar-al-haaj/1662286166",
-      "c": "#FA2D48",
-      "i": "🎵"
-    },
-    {
-      "t": "أوديوماك",
-      "u": "https://audiomack.com/mukhtar-alhaaj",
-      "c": "#FFA200",
-      "i": "🎧"
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/watch?v=i8hxAc8CaCA",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=81boB8HebHE",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=oieQ-xymVGM",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=tOEtVOZheXI",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=wgkbvWPbymE",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=xs0afZb-RsM",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=GAAXmFWw3I8",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=hh1gMOPQKJw",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=gKj4EIcTVjY",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=cibulqqXou0",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=xKLXu_YR-JQ",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=f6OCL-1gWBw",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=fa4bYSZTdn4",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=KCnC3qZooNQ",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=rRty9y5gqRg",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=qGNgK8a0QBI",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=Qwm1zaISUYY",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=CGAxGYuPffY",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=WJGxBFgRIPU",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=wf4V8bg6VGI",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=STYC-lt2nsY",
-      "title": "",
-      "category": "تلاوات"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=wfejxBpq2-U",
-      "title": "",
-      "category": "تلاوات"
-    }
-  ],
-  "about": {
-    "title": "القارئ مختار الحاج",
-    "text": "يضم موقع «القارئ مختار الحاج» وتطبيقه المصحف كاملًا بصوت القارئ مختار الحاج، إلى جانب المصحف المكتوب والتلاوات المرئية وأوقات الصلاة واتجاه القبلة والأذكار والأدعية.",
-    "image": "img/reciter.jpg"
-  },
-  "footer": {
-    "text": "نص المصحف: tanzil.net • خط المصحف: مجمع الملك فهد لطباعة المصحف الشريف",
-    "copyright": "جميع الحقوق محفوظة • mukhtaralhajj.com"
-  },
-  "prayer": {
-    "label": "القاهرة",
-    "lat": 30.0444,
-    "lon": 31.2357,
-    "method": "Egyptian",
-    "madhab": "shafi"
-  },
-  "quran": {
-    "fontSize": 32,
-    "tajweed": true
-  },
-  "reciters": [],
-  "gallery": {
-    "title": "صور القارئ",
-    "sub": "لقطات ومعرض صور القارئ مختار الحاج",
-    "photos": [
-      {
-        "img": "img/reciter.jpg",
-        "caption": "القارئ مختار الحاج"
-      },
-      {
-        "img": "img/logo.jpg",
-        "caption": "شعار القارئ مختار الحاج"
-      },
-      {
-        "img": "img/gallery/01.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/02.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/03.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/04.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/05.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/06.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/07.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/08.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/09.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/10.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/11.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/12.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/13.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/14.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/15.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/16.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/17.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/18.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/19.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/20.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/21.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/22.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/23.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/24.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/25.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/26.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/27.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/28.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/29.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/30.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/31.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/32.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/33.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/34.jpg",
-        "caption": ""
-      },
-      {
-        "img": "img/gallery/35.jpg",
-        "caption": ""
-      }
-    ]
-  },
-  "selected": [
-    {
-      "title": "",
-      "url": "https://www.youtube.com/watch?v=i8hxAc8CaCA",
-      "cat": "تلاوات",
-      "note": ""
-    },
-    {
-      "title": "",
-      "url": "https://www.youtube.com/watch?v=81boB8HebHE",
-      "cat": "تلاوات",
-      "note": ""
-    },
-    {
-      "title": "",
-      "url": "https://www.youtube.com/watch?v=oieQ-xymVGM",
-      "cat": "تلاوات",
-      "note": ""
-    },
-    {
-      "title": "",
-      "url": "https://www.youtube.com/watch?v=tOEtVOZheXI",
-      "cat": "تلاوات",
-      "note": ""
-    },
-    {
-      "title": "",
-      "url": "https://www.youtube.com/watch?v=wgkbvWPbymE",
-      "cat": "تلاوات",
-      "note": ""
-    },
-    {
-      "title": "",
-      "url": "https://www.youtube.com/watch?v=xs0afZb-RsM",
-      "cat": "تلاوات",
-      "note": ""
-    }
-  ],
-  "events": [],
-  "news": [
-    {
-      "title": "إطلاق الموقع الجديد",
-      "date": "2026-12-22",
-      "text": "يسعدنا إطلاق الموقع الرسمي الجديد للقارئ مختار الحاج، وفيه المصحف المكتوب والتلاوات والأذكار وأوقات الصلاة والمكتبة الإسلامية. تابعونا للمزيد.",
-      "img": ""
-    }
-  ],
-  "lectures": [],
-  "contact": {
-    "intro": "يسعدنا تواصلكم واقتراحاتكم وطلباتكم.",
-    "email": "",
-    "whatsapp": ""
-  },
-  "faq": [
-    {
-      "q": "هل الموقع مجاني؟",
-      "a": "نعم، كل ما في الموقع مجاني لوجه الله تعالى."
-    },
-    {
-      "q": "هل يمكنني الاستماع للمصحف كاملًا بصوت القارئ؟",
-      "a": "نعم، من صفحة «مصحف Mp3» اختر السورة وستُشغَّل مباشرة، ويمكنك الانتقال بين السور من المشغّل."
-    },
-    {
-      "q": "كيف أحدّد موقعي لأوقات الصلاة؟",
-      "a": "من صفحة «الصلاة والقبلة» اضغط زر تحديد الموقع، أو اترك الموقع الافتراضي. تُحسب الأوقات داخل جهازك دون إرسال موقعك لأي جهة."
-    },
-    {
-      "q": "هل يعمل تنبيه الأذان والموقع مغلق؟",
-      "a": "ينبّهك الموقع عند دخول الوقت ما دامت صفحة الموقع مفتوحة في المتصفح. للتنبيه الدائم نوصي بتطبيق الهاتف."
-    },
-    {
-      "q": "كيف أحفظ موضع قراءتي في المصحف؟",
-      "a": "اضغط على أي آية في المصحف ثم اختر «علامة»، وستجد علاماتك في قسم «علاماتي» ويُحفظ آخر موضع قرأته تلقائيًا."
-    },
-    {
-      "q": "كيف أشارك آية أو ذكرًا؟",
-      "a": "اضغط زر «مشاركة» فتُنشأ صورة جميلة يمكنك إرسالها أو حفظها."
-    },
-    {
-      "q": "من أين مصدر نص المصحف والأذكار؟",
-      "a": "نص المصحف من مشروع tanzil.net، وأذكار حصن المسلم لسعيد بن علي القحطاني. وننصح بمراجعة الأصول عند الاستشهاد."
-    },
-    {
-      "q": "كيف أرسل اقتراحًا أو ملاحظة؟",
-      "a": "من صفحة «اقترح علينا» اكتب رسالتك واختر طريقة الإرسال."
-    }
-  ],
-  "support": {
-    "title": "ادعم استمرار هذا العمل",
-    "text": "الموقع والتطبيق مجانيان بالكامل لوجه الله تعالى. إن نفعك ما فيهما فشاركهما صدقةً جارية، ويمكنك دعم استمرارهما وتطويرهما بالتبرع الاختياري.",
-    "links": [
-      {
-        "t": "دعم خيري - Visa or Mastercard",
-        "u": "https://link.payoneer.com/Token?t=C06F70B82F0249819DF805D9961119C5&src=mobile"
-      },
-      {
-        "t": "دعم خيري - PayPal",
-        "u": "https://www.paypal.me/muslim2027"
-      }
-    ],
-    "accounts": []
-  },
-  "ads": {
-    "enabled": true,
-    "client": "",
-    "slot": ""
-  },
-  "promo": {
-    "title": "",
-    "text": "",
-    "img": "",
-    "url": ""
-  },
-  "appAds": {
-    "enabled": "on",
-    "test": "off",
-    "home": "on",
-    "more": "on",
-    "androidBanner": "ca-app-pub-3194278662926819/3122819213",
-    "iosBanner": ""
-  },
-  "i18n": {
-    "enabled": {
-      "en": "on",
-      "id": "on"
-    },
-    "verses": "on",
-    "items": [
-      {
-        "ar": "آي بي إم (مميّز)",
-        "en": "IBM Plex (featured)",
-        "id": "IBM Plex (unggulan)"
-      },
-      {
-        "ar": "آية اليوم",
-        "en": "Verse of the Day",
-        "id": "Ayat Hari Ini"
-      },
-      {
-        "ar": "أخبار",
-        "en": "News",
-        "id": "Berita"
-      },
-      {
-        "ar": "أخبار القارئ",
-        "en": "Reciter News",
-        "id": "Berita Qari"
-      },
-      {
-        "ar": "أخضر",
-        "en": "Green",
-        "id": "Hijau"
-      },
-      {
-        "ar": "أدخل سعر الذهب أولًا",
-        "en": "Enter the gold price first",
-        "id": "Masukkan harga emas dahulu"
-      },
-      {
-        "ar": "أدر هاتفك حتى يشير السهم إلى الأعلى",
-        "en": "Turn your phone until the arrow points up",
-        "id": "Putar ponsel hingga panah menunjuk ke atas"
-      },
-      {
-        "ar": "أدوات",
-        "en": "Tools",
-        "id": "Alat"
-      },
-      {
-        "ar": "أذكار",
-        "en": "Adhkar",
-        "id": "Zikir"
-      },
-      {
-        "ar": "أذكار الصباح",
-        "en": "Morning Adhkar",
-        "id": "Zikir Pagi"
-      },
-      {
-        "ar": "أريد أن أختم القرآن في",
-        "en": "I want to finish the Quran in",
-        "id": "Saya ingin khatam Al-Quran dalam"
-      },
-      {
-        "ar": "أسئلة فقهية",
-        "en": "Fiqh Questions",
-        "id": "Pertanyaan Fikih"
-      },
-      {
-        "ar": "أسماء الله الحسنى",
-        "en": "Names of Allah",
-        "id": "Asmaul Husna"
-      },
-      {
-        "ar": "أسود",
-        "en": "Black",
-        "id": "Hitam"
-      },
-      {
-        "ar": "أقسام أخرى",
-        "en": "Other Sections",
-        "id": "Bagian Lain"
-      },
-      {
-        "ar": "أم القرى",
-        "en": "Umm al-Qura",
-        "id": "Ummul Qura"
-      },
-      {
-        "ar": "أمريكا الشمالية",
-        "en": "North America",
-        "id": "Amerika Utara"
-      },
-      {
-        "ar": "أنت تواجه القبلة ✓",
-        "en": "You are facing the Qibla ✓",
-        "id": "Anda menghadap kiblat ✓"
-      },
-      {
-        "ar": "أوقات الصلاة والقبلة",
-        "en": "Prayer Times & Qibla",
-        "id": "Waktu Salat & Kiblat"
-      },
-      {
-        "ar": "إرسال",
-        "en": "Send",
-        "id": "Kirim"
-      },
-      {
-        "ar": "إزالة الإعلانات",
-        "en": "Remove Ads",
-        "id": "Hapus Iklan"
-      },
-      {
-        "ar": "إزالة الإعلانات (دفعة واحدة) / استعادة المشتريات",
-        "en": "Remove Ads (one-time) / Restore Purchases",
-        "id": "Hapus Iklan (sekali bayar) / Pulihkan Pembelian"
-      },
-      {
-        "ar": "إعادة البدء من اليوم",
-        "en": "Restart from today",
-        "id": "Mulai ulang dari hari ini"
-      },
-      {
-        "ar": "إعدادات المصحف",
-        "en": "Mushaf Settings",
-        "id": "Pengaturan Mushaf"
-      },
-      {
-        "ar": "إلغاء",
-        "en": "Cancel",
-        "id": "Batal"
-      },
-      {
-        "ar": "إنستغرام",
-        "en": "Instagram",
-        "id": "Instagram"
-      },
-      {
-        "ar": "ابحث عن سورة...",
-        "en": "Search for a surah...",
-        "id": "Cari surah..."
-      },
-      {
-        "ar": "ابحث في الأحاديث...",
-        "en": "Search hadiths...",
-        "id": "Cari hadis..."
-      },
-      {
-        "ar": "ابحث في الأذكار والأدعية...",
-        "en": "Search adhkar and duas...",
-        "id": "Cari zikir dan doa..."
-      },
-      {
-        "ar": "ابحث في الأسئلة...",
-        "en": "Search questions...",
-        "id": "Cari pertanyaan..."
-      },
-      {
-        "ar": "ابدأ الختمة اليوم",
-        "en": "Start the Khatma today",
-        "id": "Mulai khatam hari ini"
-      },
-      {
-        "ar": "ابدأ قراءة القرآن",
-        "en": "Start Reading Quran",
-        "id": "Mulai Membaca Al-Quran"
-      },
-      {
-        "ar": "ادعم التطبيق",
-        "en": "Support the App",
-        "id": "Dukung Aplikasi"
-      },
-      {
-        "ar": "ادفع مرة واحدة فقط، وتختفي الإعلانات نهائيًا من التطبيق، وتدعم استمراره وتطويره. لا اشتراك ولا تجديد.",
-        "en": "Pay once and ads disappear from the app for good, while supporting its continued development. No subscription, no renewal.",
-        "id": "Bayar sekali saja, iklan hilang selamanya dari aplikasi dan Anda mendukung pengembangannya. Tanpa langganan."
-      },
-      {
-        "ar": "استعادة مشترياتي السابقة",
-        "en": "Restore my previous purchases",
-        "id": "Pulihkan pembelian saya sebelumnya"
-      },
-      {
-        "ar": "استمتع بلا إعلانات للأبد",
-        "en": "Enjoy ad-free forever",
-        "id": "Nikmati tanpa iklan selamanya"
-      },
-      {
-        "ar": "استمع",
-        "en": "Listen",
-        "id": "Dengarkan"
-      },
-      {
-        "ar": "اضغط لعرض الحديث",
-        "en": "Tap to show the hadith",
-        "id": "Ketuk untuk menampilkan hadis"
-      },
-      {
-        "ar": "اضغط للإعادة",
-        "en": "Tap to reset",
-        "id": "Ketuk untuk mengulang"
-      },
-      {
-        "ar": "اضغط للعدّ",
-        "en": "Tap to count",
-        "id": "Ketuk untuk menghitung"
-      },
-      {
-        "ar": "اضغط للفتح",
-        "en": "Tap to unlock",
-        "id": "Ketuk untuk membuka"
-      },
-      {
-        "ar": "اضغط مطولًا على أي آية لإضافة علامة مرجعية",
-        "en": "Long-press any verse to add a bookmark",
-        "id": "Tekan lama pada ayat mana pun untuk menambah penanda"
-      },
-      {
-        "ar": "افتح التطبيق",
-        "en": "Open the app",
-        "id": "Buka aplikasi"
-      },
-      {
-        "ar": "افتح المصحف",
-        "en": "Open the Mushaf",
-        "id": "Buka Mushaf"
-      },
-      {
-        "ar": "اكتب رسالتك أو اقتراحك...",
-        "en": "Write your message or suggestion...",
-        "id": "Tulis pesan atau saran Anda..."
-      },
-      {
-        "ar": "الأجزاء",
-        "en": "Juz",
-        "id": "Juz"
-      },
-      {
-        "ar": "الأذان",
-        "en": "Adhan",
-        "id": "Azan"
-      },
-      {
-        "ar": "الأذان بصوت القارئ",
-        "en": "Adhan in the Reciter's Voice",
-        "id": "Azan dengan Suara Qari"
-      },
-      {
-        "ar": "الأذان بصوت القارئ مختار الحاج",
-        "en": "Adhan in the voice of Reciter Mokhtar El-Hag",
-        "id": "Azan dengan suara Qari Mukhtar al-Haj"
-      },
-      {
-        "ar": "الأذان بصوته",
-        "en": "Adhan in his voice",
-        "id": "Azan dengan suaranya"
-      },
-      {
-        "ar": "الأذكار",
-        "en": "Adhkar",
-        "id": "Zikir"
-      },
-      {
-        "ar": "الأذكار والأدعية",
-        "en": "Adhkar & Duas",
-        "id": "Zikir & Doa"
-      },
-      {
-        "ar": "الأربعون النووية",
-        "en": "The Forty Hadith of Nawawi",
-        "id": "Hadis Arbain Nawawi"
-      },
-      {
-        "ar": "الأسئلة الشائعة",
-        "en": "FAQ",
-        "id": "Pertanyaan Umum"
-      },
-      {
-        "ar": "الأقسام",
-        "en": "Sections",
-        "id": "Bagian"
-      },
-      {
-        "ar": "الإشعارات مغلقة",
-        "en": "Notifications are off",
-        "id": "Notifikasi nonaktif"
-      },
-      {
-        "ar": "الإصدار الأول",
-        "en": "First release",
-        "id": "Rilis pertama"
-      },
-      {
-        "ar": "الإعدادات",
-        "en": "Settings",
-        "id": "Pengaturan"
-      },
-      {
-        "ar": "التطبيق مقفل",
-        "en": "App is locked",
-        "id": "Aplikasi terkunci"
-      },
-      {
-        "ar": "التقويم",
-        "en": "Calendar",
-        "id": "Kalender"
-      },
-      {
-        "ar": "التقويم الهجري",
-        "en": "Hijri Calendar",
-        "id": "Kalender Hijriah"
-      },
-      {
-        "ar": "الثلث الأخير",
-        "en": "Last third of the night",
-        "id": "Sepertiga malam terakhir"
-      },
-      {
-        "ar": "الجمهور",
-        "en": "Majority",
-        "id": "Jumhur"
-      },
-      {
-        "ar": "الحديث",
-        "en": "Hadith",
-        "id": "Hadis"
-      },
-      {
-        "ar": "الحماية",
-        "en": "Security",
-        "id": "Keamanan"
-      },
-      {
-        "ar": "الدروس والمحاضرات",
-        "en": "Lessons & Lectures",
-        "id": "Pelajaran & Ceramah"
-      },
-      {
-        "ar": "الدعم",
-        "en": "Support",
-        "id": "Dukungan"
-      },
-      {
-        "ar": "الديون المستحقة عليك الآن",
-        "en": "Debts due now",
-        "id": "Utang yang jatuh tempo sekarang"
-      },
-      {
-        "ar": "الذهب (بالجرام)",
-        "en": "Gold (grams)",
-        "id": "Emas (gram)"
-      },
-      {
-        "ar": "الرئيسية",
-        "en": "Home",
-        "id": "Beranda"
-      },
-      {
-        "ar": "الزكاة ٢٫٥٪ بعد مرور الحول. للاستفسار راجع أهل العلم في بلدك.",
-        "en": "Zakat is 2.5% after one lunar year. Consult scholars in your country for details.",
-        "id": "Zakat 2,5% setelah berlalu satu haul. Tanyakan kepada ulama di negara Anda."
-      },
-      {
-        "ar": "السبحة",
-        "en": "Tasbih",
-        "id": "Tasbih"
-      },
-      {
-        "ar": "السبحة الإلكترونية",
-        "en": "Digital Tasbih",
-        "id": "Tasbih Digital"
-      },
-      {
-        "ar": "السنن الرواتب",
-        "en": "Rawatib Sunnahs",
-        "id": "Sunah Rawatib"
-      },
-      {
-        "ar": "السور",
-        "en": "Surahs",
-        "id": "Surah"
-      },
-      {
-        "ar": "السورة التالية",
-        "en": "Next Surah",
-        "id": "Surah Berikutnya"
-      },
-      {
-        "ar": "السورة غير موجودة",
-        "en": "Surah not found",
-        "id": "Surah tidak ditemukan"
-      },
-      {
-        "ar": "السيرة النبوية",
-        "en": "Prophetic Biography",
-        "id": "Sirah Nabawiyah"
-      },
-      {
-        "ar": "الشروق",
-        "en": "Sunrise",
-        "id": "Terbit"
-      },
-      {
-        "ar": "الصفحات",
-        "en": "Pages",
-        "id": "Halaman"
-      },
-      {
-        "ar": "الصفحة غير موجودة",
-        "en": "Page not found",
-        "id": "Halaman tidak ditemukan"
-      },
-      {
-        "ar": "الصلاة",
-        "en": "Prayer",
-        "id": "Salat"
-      },
-      {
-        "ar": "الصلاة والأذان",
-        "en": "Prayer & Adhan",
-        "id": "Salat & Azan"
-      },
-      {
-        "ar": "الصلوات",
-        "en": "Prayers",
-        "id": "Salat"
-      },
-      {
-        "ar": "الصوتيات",
-        "en": "Audio",
-        "id": "Audio"
-      },
-      {
-        "ar": "الظهر",
-        "en": "Dhuhr",
-        "id": "Zuhur"
-      },
-      {
-        "ar": "العشاء",
-        "en": "Isha",
-        "id": "Isya"
-      },
-      {
-        "ar": "العصر",
-        "en": "Asr",
-        "id": "Asar"
-      },
-      {
-        "ar": "العلامات المرجعية",
-        "en": "Bookmarks",
-        "id": "Penanda"
-      },
-      {
-        "ar": "الفجر",
-        "en": "Fajr",
-        "id": "Subuh"
-      },
-      {
-        "ar": "الفعاليات",
-        "en": "Events",
-        "id": "Acara"
-      },
-      {
-        "ar": "القارئ مختار الحاج",
-        "en": "Reciter Mokhtar El-Hag",
-        "id": "Qari Mukhtar al-Haj"
-      },
-      {
-        "ar": "القاهرة",
-        "en": "Cairo",
-        "id": "Kairo"
-      },
-      {
-        "ar": "القبلة",
-        "en": "Qibla",
-        "id": "Kiblat"
-      },
-      {
-        "ar": "القرآن",
-        "en": "Quran",
-        "id": "Al-Quran"
-      },
-      {
-        "ar": "القرآن والأذكار",
-        "en": "Quran & Adhkar",
-        "id": "Al-Quran & Zikir"
-      },
-      {
-        "ar": "الكل",
-        "en": "All",
-        "id": "Semua"
-      },
-      {
-        "ar": "الكويت",
-        "en": "Kuwait",
-        "id": "Kuwait"
-      },
-      {
-        "ar": "اللَّه",
-        "en": "Allah",
-        "id": "Allah"
-      },
-      {
-        "ar": "المذهب (وقت العصر)",
-        "en": "School of thought (Asr time)",
-        "id": "Mazhab (waktu Asar)"
-      },
-      {
-        "ar": "المرئيات",
-        "en": "Videos",
-        "id": "Video"
-      },
-      {
-        "ar": "المرعي",
-        "en": "Al-Mar'i",
-        "id": "Al-Mar'i"
-      },
-      {
-        "ar": "المزيد",
-        "en": "More",
-        "id": "Lainnya"
-      },
-      {
-        "ar": "المصحف",
-        "en": "Mushaf",
-        "id": "Mushaf"
-      },
-      {
-        "ar": "المصحف الشريف",
-        "en": "The Noble Quran",
-        "id": "Al-Quran Mulia"
-      },
-      {
-        "ar": "المصحف بخط المجمّع",
-        "en": "Mushaf in the Complex's script",
-        "id": "Mushaf dengan khat Kompleks"
-      },
-      {
-        "ar": "المصحف كاملًا بصوته",
-        "en": "The full Quran in his voice",
-        "id": "Al-Quran lengkap dengan suaranya"
-      },
-      {
-        "ar": "المغرب",
-        "en": "Maghrib",
-        "id": "Magrib"
-      },
-      {
-        "ar": "المكتبة الإسلامية",
-        "en": "Islamic Library",
-        "id": "Perpustakaan Islam"
-      },
-      {
-        "ar": "المكتبة المرئية فارغة",
-        "en": "The video library is empty",
-        "id": "Pustaka video masih kosong"
-      },
-      {
-        "ar": "المكتبة والأدوات",
-        "en": "Library & Tools",
-        "id": "Pustaka & Alat"
-      },
-      {
-        "ar": "المناسبات القادمة",
-        "en": "Upcoming Occasions",
-        "id": "Peristiwa Mendatang"
-      },
-      {
-        "ar": "النتيجة",
-        "en": "Result",
-        "id": "Hasil"
-      },
-      {
-        "ar": "النقد والمدخرات",
-        "en": "Cash & Savings",
-        "id": "Uang Tunai & Tabungan"
-      },
-      {
-        "ar": "الهيئة المصرية",
-        "en": "Egyptian General Authority",
-        "id": "Otoritas Mesir"
-      },
-      {
-        "ar": "الوضع الليلي",
-        "en": "Night mode",
-        "id": "Mode malam"
-      },
-      {
-        "ar": "اليوم",
-        "en": "Today",
-        "id": "Hari ini"
-      },
-      {
-        "ar": "بدون إعلانات",
-        "en": "Ad-free",
-        "id": "Tanpa iklan"
-      },
-      {
-        "ar": "تأكيد تفعيل القفل",
-        "en": "Confirm enabling the lock",
-        "id": "Konfirmasi pengaktifan kunci"
-      },
-      {
-        "ar": "تابعنا",
-        "en": "Follow Us",
-        "id": "Ikuti Kami"
-      },
-      {
-        "ar": "تجوّل",
-        "en": "Explore",
-        "id": "Jelajahi"
-      },
-      {
-        "ar": "تشغيل الأذان كاملًا الآن (تجربة)",
-        "en": "Play full adhan now (test)",
-        "id": "Putar azan penuh sekarang (uji coba)"
-      },
-      {
-        "ar": "تصفير",
-        "en": "Reset",
-        "id": "Setel ulang"
-      },
-      {
-        "ar": "تصفّح",
-        "en": "Browse",
-        "id": "Telusuri"
-      },
-      {
-        "ar": "تعذّر تحديد الموقع، تم استخدام القاهرة.",
-        "en": "Could not get your location; Cairo is used.",
-        "id": "Lokasi tidak dapat ditentukan; Kairo digunakan."
-      },
-      {
-        "ar": "تعذّر قراءة البوصلة على هذا الجهاز.",
-        "en": "The compass cannot be read on this device.",
-        "id": "Kompas tidak dapat dibaca di perangkat ini."
-      },
-      {
-        "ar": "تفعيل الأذان عند دخول الوقت",
-        "en": "Play adhan at prayer time",
-        "id": "Aktifkan azan saat masuk waktu"
-      },
-      {
-        "ar": "تقبّل الله منك ✓",
-        "en": "May Allah accept it from you ✓",
-        "id": "Semoga Allah menerima amalmu ✓"
-      },
-      {
-        "ar": "تلاوات على يوتيوب",
-        "en": "Recitations on YouTube",
-        "id": "Tilawah di YouTube"
-      },
-      {
-        "ar": "تلاوات مختارة",
-        "en": "Selected Recitations",
-        "id": "Tilawah Pilihan"
-      },
-      {
-        "ar": "تلاوة للقارئ مختار الحاج",
-        "en": "Recitation by Mokhtar El-Hag",
-        "id": "Tilawah oleh Qari Mukhtar al-Haj"
-      },
-      {
-        "ar": "تم",
-        "en": "Done",
-        "id": "Selesai"
-      },
-      {
-        "ar": "تنبيه عند كل صلاة",
-        "en": "Alert at every prayer",
-        "id": "Peringatan setiap salat"
-      },
-      {
-        "ar": "تواصل معنا",
-        "en": "Contact Us",
-        "id": "Hubungi Kami"
-      },
-      {
-        "ar": "جارٍ المعالجة…",
-        "en": "Processing…",
-        "id": "Memproses…"
-      },
-      {
-        "ar": "جارٍ تحديد الموقع…",
-        "en": "Locating…",
-        "id": "Menentukan lokasi…"
-      },
-      {
-        "ar": "جارٍ تحديد موقعك...",
-        "en": "Finding your location...",
-        "id": "Menentukan lokasi Anda..."
-      },
-      {
-        "ar": "جارٍ قراءة البوصلة...",
-        "en": "Reading the compass...",
-        "id": "Membaca kompas..."
-      },
-      {
-        "ar": "جزاك الله خيرًا على دعمك. لن تظهر لك الإعلانات بعد الآن على هذا الحساب.",
-        "en": "May Allah reward you for your support. Ads will no longer appear on this account.",
-        "id": "Jazakallahu khairan atas dukungan Anda. Iklan tidak akan muncul lagi di akun ini."
-      },
-      {
-        "ar": "حاسبة الزكاة",
-        "en": "Zakat Calculator",
-        "id": "Kalkulator Zakat"
-      },
-      {
-        "ar": "حجم الخط",
-        "en": "Font size",
-        "id": "Ukuran font"
-      },
-      {
-        "ar": "حنفي",
-        "en": "Hanafi",
-        "id": "Hanafi"
-      },
-      {
-        "ar": "حول التطبيق",
-        "en": "About the App",
-        "id": "Tentang Aplikasi"
-      },
-      {
-        "ar": "ختمة",
-        "en": "Khatma",
-        "id": "Khatam"
-      },
-      {
-        "ar": "خطوط التطبيق",
-        "en": "App fonts",
-        "id": "Font aplikasi"
-      },
-      {
-        "ar": "دبي",
-        "en": "Dubai",
-        "id": "Dubai"
-      },
-      {
-        "ar": "دروس ومحاضرات",
-        "en": "Lessons & Lectures",
-        "id": "Pelajaran & Ceramah"
-      },
-      {
-        "ar": "رابط يوتيوب غير صالح.",
-        "en": "Invalid YouTube link.",
-        "id": "Tautan YouTube tidak valid."
-      },
-      {
-        "ar": "رابطة العالم الإسلامي",
-        "en": "Muslim World League",
-        "id": "Liga Dunia Muslim"
-      },
-      {
-        "ar": "رقم الإصدار",
-        "en": "Version number",
-        "id": "Nomor versi"
-      },
-      {
-        "ar": "ركن القارئ",
-        "en": "Reciter's Corner",
-        "id": "Sudut Qari"
-      },
-      {
-        "ar": "رمز الهاتف",
-        "en": "Phone code",
-        "id": "Kode ponsel"
-      },
-      {
-        "ar": "رملي",
-        "en": "Sand",
-        "id": "Pasir"
-      },
-      {
-        "ar": "ريديكس",
-        "en": "Readex",
-        "id": "Readex"
-      },
-      {
-        "ar": "زمردي",
-        "en": "Emerald",
-        "id": "Zamrud"
-      },
-      {
-        "ar": "ساهم في استمرار هذا العمل لوجه الله",
-        "en": "Help keep this work going for the sake of Allah",
-        "id": "Bantu kelangsungan karya ini karena Allah"
-      },
-      {
-        "ar": "سبوتيفاي",
-        "en": "Spotify",
-        "id": "Spotify"
-      },
-      {
-        "ar": "سعر جرام الذهب عيار ٢٤ اليوم (بعملتك)",
-        "en": "Today's 24K gold price per gram (your currency)",
-        "id": "Harga emas 24K per gram hari ini (mata uang Anda)"
-      },
-      {
-        "ar": "صلاة الضحى",
-        "en": "Duha Prayer",
-        "id": "Salat Duha"
-      },
-      {
-        "ar": "صوتيات القارئ",
-        "en": "Reciter's Audio",
-        "id": "Audio Qari"
-      },
-      {
-        "ar": "صور القارئ",
-        "en": "Reciter's Photos",
-        "id": "Foto Qari"
-      },
-      {
-        "ar": "طريقة الحساب",
-        "en": "Calculation method",
-        "id": "Metode perhitungan"
-      },
-      {
-        "ar": "عدّاد التسبيح",
-        "en": "Tasbih Counter",
-        "id": "Penghitung Tasbih"
-      },
-      {
-        "ar": "عروض التجارة",
-        "en": "Trade goods",
-        "id": "Barang dagangan"
-      },
-      {
-        "ar": "عن القارئ",
-        "en": "About the Reciter",
-        "id": "Tentang Qari"
-      },
-      {
-        "ar": "غير متاح",
-        "en": "Unavailable",
-        "id": "Tidak tersedia"
-      },
-      {
-        "ar": "فاتح",
-        "en": "Light",
-        "id": "Terang"
-      },
-      {
-        "ar": "فتح الرابط ›",
-        "en": "Open link ›",
-        "id": "Buka tautan ›"
-      },
-      {
-        "ar": "فتح القفل",
-        "en": "Unlock",
-        "id": "Buka kunci"
-      },
-      {
-        "ar": "فتح في يوتيوب",
-        "en": "Open in YouTube",
-        "id": "Buka di YouTube"
-      },
-      {
-        "ar": "فعاليات",
-        "en": "Events",
-        "id": "Acara"
-      },
-      {
-        "ar": "فعّل إذن الإشعارات للتطبيق من إعدادات الهاتف ليعمل الأذان.",
-        "en": "Enable notifications for the app in your phone settings so the adhan works.",
-        "id": "Aktifkan izin notifikasi aplikasi di pengaturan ponsel agar azan berfungsi."
-      },
-      {
-        "ar": "فعّل البصمة أو رمز القفل في إعدادات هاتفك أولًا.",
-        "en": "Enable fingerprint or a lock code in your phone settings first.",
-        "id": "Aktifkan sidik jari atau kode kunci di pengaturan ponsel terlebih dahulu."
-      },
-      {
-        "ar": "فيسبوك",
-        "en": "Facebook",
-        "id": "Facebook"
-      },
-      {
-        "ar": "قصص الأنبياء",
-        "en": "Stories of the Prophets",
-        "id": "Kisah Para Nabi"
-      },
-      {
-        "ar": "قطر",
-        "en": "Qatar",
-        "id": "Qatar"
-      },
-      {
-        "ar": "قفل التطبيق بالبصمة أو الوجه",
-        "en": "Lock the app with fingerprint or face",
-        "id": "Kunci aplikasi dengan sidik jari atau wajah"
-      },
-      {
-        "ar": "قيمة الفضة",
-        "en": "Silver value",
-        "id": "Nilai perak"
-      },
-      {
-        "ar": "قيّم التطبيق في المتجر",
-        "en": "Rate the app in the store",
-        "id": "Beri nilai aplikasi di toko"
-      },
-      {
-        "ar": "كراتشي",
-        "en": "Karachi",
-        "id": "Karachi"
-      },
-      {
-        "ar": "لا توجد أخبار حاليًا",
-        "en": "No news right now",
-        "id": "Belum ada berita"
-      },
-      {
-        "ar": "لا توجد علامات بعد. اضغط مطولًا على آية في المصحف لحفظها.",
-        "en": "No bookmarks yet. Long-press a verse in the Mushaf to save it.",
-        "id": "Belum ada penanda. Tekan lama pada ayat di Mushaf untuk menyimpannya."
-      },
-      {
-        "ar": "لا توجد فعاليات قادمة حاليًا",
-        "en": "No upcoming events",
-        "id": "Belum ada acara mendatang"
-      },
-      {
-        "ar": "لا توجد نتائج",
-        "en": "No results",
-        "id": "Tidak ada hasil"
-      },
-      {
-        "ar": "لم تُضف دروس بعد",
-        "en": "No lessons added yet",
-        "id": "Belum ada pelajaran"
-      },
-      {
-        "ar": "لم تُضَف الملفات الصوتية بعد",
-        "en": "No audio files added yet",
-        "id": "Belum ada file audio"
-      },
-      {
-        "ar": "لم يبلغ النصاب، لا زكاة عليك",
-        "en": "Below the nisab; no zakat is due",
-        "id": "Belum mencapai nisab; tidak wajib zakat"
-      },
-      {
-        "ar": "لم يتم السماح بالوصول للموقع، تم استخدام القاهرة. يمكنك تفعيل الإذن من إعدادات الجهاز.",
-        "en": "Location access was not allowed; Cairo is used. You can enable it in device settings.",
-        "id": "Akses lokasi tidak diizinkan; Kairo digunakan. Anda bisa mengaktifkannya di pengaturan perangkat."
-      },
-      {
-        "ar": "ليلي",
-        "en": "Night",
-        "id": "Malam"
-      },
-      {
-        "ar": "متابعة القراءة",
-        "en": "Continue Reading",
-        "id": "Lanjutkan Membaca"
-      },
-      {
-        "ar": "مخطط الختمة",
-        "en": "Khatma Planner",
-        "id": "Perencana Khatam"
-      },
-      {
-        "ar": "مدنية",
-        "en": "Medinan",
-        "id": "Madaniyah"
-      },
-      {
-        "ar": "مشاركة آية اليوم",
-        "en": "Share the Verse of the Day",
-        "id": "Bagikan Ayat Hari Ini"
-      },
-      {
-        "ar": "مشاركة كصورة",
-        "en": "Share as image",
-        "id": "Bagikan sebagai gambar"
-      },
-      {
-        "ar": "مشاركة نص",
-        "en": "Share text",
-        "id": "Bagikan teks"
-      },
-      {
-        "ar": "مظهر التطبيق",
-        "en": "App appearance",
-        "id": "Tampilan aplikasi"
-      },
-      {
-        "ar": "معلومة مهمة",
-        "en": "Important note",
-        "id": "Info penting"
-      },
-      {
-        "ar": "مكية",
-        "en": "Meccan",
-        "id": "Makkiyah"
-      },
-      {
-        "ar": "ملاحظة: الشراء لا يعمل داخل Expo Go، يعمل في نسخة المتجر.",
-        "en": "Note: purchases don't work in Expo Go; they work in the store version.",
-        "id": "Catatan: pembelian tidak berfungsi di Expo Go, hanya di versi toko."
-      },
-      {
-        "ar": "منتصف الليل",
-        "en": "Midnight",
-        "id": "Tengah malam"
-      },
-      {
-        "ar": "منصات القارئ مختار الحاج",
-        "en": "Reciter's Platforms",
-        "id": "Platform Qari"
-      },
-      {
-        "ar": "موقعك الحالي",
-        "en": "Your current location",
-        "id": "Lokasi Anda saat ini"
-      },
-      {
-        "ar": "نسختك بدون إعلانات",
-        "en": "Your ad-free version",
-        "id": "Versi Anda tanpa iklan"
-      },
-      {
-        "ar": "نعناعي",
-        "en": "Mint",
-        "id": "Mint"
-      },
-      {
-        "ar": "وردك اليومي",
-        "en": "Your daily portion",
-        "id": "Wirid harian Anda"
-      },
-      {
-        "ar": "يوتيوب",
-        "en": "YouTube",
-        "id": "YouTube"
-      },
-      {
-        "ar": "يوتيوب ميوزك",
-        "en": "YouTube Music",
-        "id": "YouTube Music"
-      },
-      {
-        "ar": "١١٤ سورة بخط المصحف",
-        "en": "114 surahs in Mushaf script",
-        "id": "114 surah dengan khat Mushaf"
-      },
-      {
-        "ar": "أبل ميوزك",
-        "en": "Apple Music",
-        "id": "Apple Music"
-      },
-      {
-        "ar": "أنغامي",
-        "en": "Anghami",
-        "id": "Anghami"
-      },
-      {
-        "ar": "أوديوماك",
-        "en": "Audiomack",
-        "id": "Audiomack"
-      },
-      {
-        "ar": "شارك التطبيق (صدقة جارية)",
-        "en": "Share the app (ongoing charity)",
-        "id": "Bagikan aplikasi (sedekah jariyah)"
-      },
-      {
-        "ar": "صدقة جارية: شارك التطبيق أو ادعمه",
-        "en": "Ongoing charity: share or support the app",
-        "id": "Sedekah jariyah: bagikan atau dukung aplikasi"
-      },
-      {
-        "ar": "مصحف Mp3",
-        "en": "Mp3 Quran",
-        "id": "Quran Mp3"
-      },
-      {
-        "ar": "الصلاة والقبلة",
-        "en": "Prayer & Qibla",
-        "id": "Salat & Kiblat"
-      },
-      {
-        "ar": "تحميل التطبيق",
-        "en": "Download the App",
-        "id": "Unduh Aplikasi"
-      },
-      {
-        "ar": "ادعم",
-        "en": "Support",
-        "id": "Dukung"
-      },
-      {
-        "ar": "❤ ادعم الموقع",
-        "en": "❤ Support the website",
-        "id": "❤ Dukung situs"
-      },
-      {
-        "ar": "سياسة الخصوصية",
-        "en": "Privacy Policy",
-        "id": "Kebijakan Privasi"
-      },
-      {
-        "ar": "جميع الحقوق محفوظة • mukhtaralhajj.com",
-        "en": "All rights reserved • mukhtaralhajj.com",
-        "id": "Hak cipta dilindungi • mukhtaralhajj.com"
-      },
-      {
-        "ar": "نص المصحف: tanzil.net • خط المصحف: مجمع الملك فهد لطباعة المصحف الشريف",
-        "en": "Quran text: tanzil.net • Font: King Fahd Complex for the Printing of the Holy Quran",
-        "id": "Teks Al-Quran: tanzil.net • Font: Kompleks Percetakan Al-Quran Raja Fahd"
-      },
-      {
-        "ar": "القرآن الكريم",
-        "en": "The Holy Quran",
-        "id": "Al-Quran Al-Karim"
-      },
-      {
-        "ar": "ختمة القرآن",
-        "en": "Quran Khatma",
-        "id": "Khatam Al-Quran"
-      },
-      {
-        "ar": "رواه مسلم",
-        "en": "Narrated by Muslim",
-        "id": "Diriwayatkan oleh Muslim"
-      },
-      {
-        "ar": "منصات القارئ",
-        "en": "Reciter's Platforms",
-        "id": "Platform Qari"
-      },
-      {
-        "ar": "تلاوات",
-        "en": "Recitations",
-        "id": "Tilawah"
-      },
-      {
-        "ar": "المناسبات والأمسيات",
-        "en": "Events & Evenings",
-        "id": "Acara & Malam Pengajian"
-      },
-      {
-        "ar": "الدروس والخطب",
-        "en": "Lessons & Sermons",
-        "id": "Pelajaran & Khutbah"
-      },
-      {
-        "ar": "حمّل التطبيق",
-        "en": "Download the App",
-        "id": "Unduh Aplikasi"
-      },
-      {
-        "ar": "استمع الآن",
-        "en": "Listen Now",
-        "id": "Dengarkan Sekarang"
-      },
-      {
-        "ar": "أقسام الموقع والتطبيق",
-        "en": "Website & App Sections",
-        "id": "Bagian Situs & Aplikasi"
-      },
-      {
-        "ar": "كل ما تحتاجه في رحلتك مع كتاب الله",
-        "en": "Everything you need on your journey with the Book of Allah",
-        "id": "Semua yang Anda butuhkan dalam perjalanan bersama Kitabullah"
-      },
-      {
-        "ar": "المصحف المكتوب",
-        "en": "The Written Mushaf",
-        "id": "Mushaf Tertulis"
-      },
-      {
-        "ar": "المصحف الكامل بخط المصحف العثماني مع بحث وتكبير للخط.",
-        "en": "The complete Quran in Uthmani script with search and font zoom.",
-        "id": "Al-Quran lengkap dengan khat Utsmani, dilengkapi pencarian dan pembesaran font."
-      },
-      {
-        "ar": "المصحف كاملًا بصوت القارئ مختار الحاج، من الفاتحة إلى الناس بالترتيب.",
-        "en": "The full Quran in the voice of Mokhtar El-Hag, from Al-Fatiha to An-Nas.",
-        "id": "Al-Quran lengkap dengan suara Qari Mukhtar al-Haj, dari Al-Fatihah hingga An-Nas."
-      },
-      {
-        "ar": "تلاوات مرئية مختارة تُشغَّل مباشرة داخل الموقع.",
-        "en": "Selected video recitations played right on the site.",
-        "id": "Tilawah video pilihan yang diputar langsung di situs."
-      },
-      {
-        "ar": "أوقات الصلاة بحسب موقعك مع العدّ التنازلي وبوصلة القبلة.",
-        "en": "Prayer times for your location with a countdown and Qibla compass.",
-        "id": "Waktu salat sesuai lokasi Anda dengan hitung mundur dan kompas kiblat."
-      },
-      {
-        "ar": "أذكار الصباح والمساء والنوم وأدعية من القرآن والسنة مع سبحة إلكترونية.",
-        "en": "Morning, evening and sleep adhkar and duas from the Quran and Sunnah, with a digital tasbih.",
-        "id": "Zikir pagi, petang, tidur dan doa dari Al-Quran dan Sunnah, dengan tasbih digital."
-      },
-      {
-        "ar": "نسخة للآيفون والأندرويد للاستماع في أي وقت.",
-        "en": "iPhone and Android versions to listen anytime.",
-        "id": "Versi iPhone dan Android untuk mendengarkan kapan saja."
-      },
-      {
-        "ar": "الأسماء التسعة والتسعون مع معنى كل اسم، ومشاركتها كصور جميلة.",
-        "en": "The 99 names with the meaning of each, shareable as beautiful images.",
-        "id": "99 nama dengan makna masing-masing, dapat dibagikan sebagai gambar indah."
-      },
-      {
-        "ar": "اثنان وأربعون حديثًا جامعًا مشكولة مع المصدر والفائدة.",
-        "en": "Forty-two comprehensive hadiths, vocalized with source and benefits.",
-        "id": "Empat puluh dua hadis lengkap berharakat beserta sumber dan faedahnya."
-      },
-      {
-        "ar": "السورة التالية ←",
-        "en": "Next Surah ←",
-        "id": "Surah Berikutnya ←"
-      },
-      {
-        "ar": "→ السورة السابقة",
-        "en": "→ Previous Surah",
-        "id": "→ Surah Sebelumnya"
-      },
-      {
-        "ar": "◀ مفاتيح التجويد",
-        "en": "◀ Tajweed key",
-        "id": "◀ Kunci Tajwid"
-      },
-      {
-        "ar": "إظهار ألوان التجويد",
-        "en": "Show Tajweed colors",
-        "id": "Tampilkan warna Tajwid"
-      },
-      {
-        "ar": "▶ شغّل من الفاتحة",
-        "en": "▶ Play from Al-Fatiha",
-        "id": "▶ Putar dari Al-Fatihah"
-      },
-      {
-        "ar": "🖼 مشاركة",
-        "en": "🖼 Share",
-        "id": "🖼 Bagikan"
-      },
-      {
-        "ar": "قريبًا على",
-        "en": "Coming soon on",
-        "id": "Segera hadir di"
-      },
-      {
-        "ar": "بصوت",
-        "en": "In the voice of",
-        "id": "Dengan suara"
-      },
-      {
-        "ar": "تلاوة بصوت القارئ مختار الحاج",
-        "en": "Recitation by Mokhtar El-Hag",
-        "id": "Tilawah oleh Qari Mukhtar al-Haj"
-      },
-      {
-        "ar": "☪ القارئ مختار الحاج",
-        "en": "☪ Reciter Mokhtar El-Hag",
-        "id": "☪ Qari Mukhtar al-Haj"
-      },
-      {
-        "ar": "الفجر القادمة",
-        "en": "Next: Fajr",
-        "id": "Berikutnya: Subuh"
-      },
-      {
-        "ar": "عودة",
-        "en": "Back",
-        "id": "Kembali"
-      },
-      {
-        "ar": "تصغير الخط",
-        "en": "Smaller font",
-        "id": "Perkecil font"
-      },
-      {
-        "ar": "تكبير الخط",
-        "en": "Larger font",
-        "id": "Perbesar font"
-      },
-      {
-        "ar": "تبديل المظهر",
-        "en": "Toggle theme",
-        "id": "Ganti tema"
-      },
-      {
-        "ar": "بحث في الموقع",
-        "en": "Search the site",
-        "id": "Cari di situs"
-      },
-      {
-        "ar": "القائمة الرئيسية",
-        "en": "Main menu",
-        "id": "Menu utama"
-      },
-      {
-        "ar": "ترجمة الآيات:",
-        "en": "Verse translation:",
-        "id": "Terjemahan ayat:"
-      },
-      {
-        "ar": "بدون ترجمة",
-        "en": "No translation",
-        "id": "Tanpa terjemahan"
-      },
-      {
-        "ar": "ترجمة الآيات",
-        "en": "Verse translation",
-        "id": "Terjemahan ayat"
-      },
-      {
-        "ar": "ترجمة الآيات تحت كل آية",
-        "en": "Translation under each verse",
-        "id": "Terjemahan di bawah setiap ayat"
-      },
-      {
-        "ar": "حسب لغة الواجهة",
-        "en": "Same as app language",
-        "id": "Sesuai bahasa aplikasi"
-      },
-      {
-        "ar": "التفاسير",
-        "en": "Tafsir Books",
-        "id": "Kitab Tafsir"
-      },
-      {
-        "ar": "الروايات",
-        "en": "Riwayat (Readings)",
-        "id": "Riwayat (Qiraat)"
-      },
-      {
-        "ar": "روايات القرآن",
-        "en": "Quran Riwayat",
-        "id": "Riwayat Al-Quran"
-      },
-      {
-        "ar": "سور القرآن",
-        "en": "Surahs of the Quran",
-        "id": "Surah Al-Quran"
-      },
-      {
-        "ar": "أجزاء القرآن",
-        "en": "Juz of the Quran",
-        "id": "Juz Al-Quran"
-      },
-      {
-        "ar": "آيات القرآن",
-        "en": "Verses of the Quran",
-        "id": "Ayat Al-Quran"
-      },
-      {
-        "ar": "أحزاب القرآن",
-        "en": "Hizb of the Quran",
-        "id": "Hizb Al-Quran"
-      },
-      {
-        "ar": "تفسير القرآن بكل اللغات",
-        "en": "Quran Tafsir in all languages",
-        "id": "Tafsir Al-Quran dalam semua bahasa"
-      },
-      {
-        "ar": "تراجم القرآن بكل اللغات",
-        "en": "Quran translations in all languages",
-        "id": "Terjemahan Al-Quran dalam semua bahasa"
-      },
-      {
-        "ar": "إعراب القرآن",
-        "en": "Quran Grammar (I'rab)",
-        "id": "I'rab Al-Quran"
-      },
-      {
-        "ar": "فضائل سور القرآن",
-        "en": "Virtues of the Surahs",
-        "id": "Keutamaan Surah Al-Quran"
-      },
-      {
-        "ar": "مواضيع الآيات",
-        "en": "Topics of the Verses",
-        "id": "Topik Ayat"
-      },
-      {
-        "ar": "اذهب",
-        "en": "Go",
-        "id": "Pergi"
-      },
-      {
-        "ar": "اللغة",
-        "en": "Language",
-        "id": "Bahasa"
-      },
-      {
-        "ar": "الكتاب",
-        "en": "Book",
-        "id": "Kitab"
-      },
-      {
-        "ar": "السورة",
-        "en": "Surah",
-        "id": "Surah"
-      },
-      {
-        "ar": "الرواية",
-        "en": "Riwayah",
-        "id": "Riwayah"
-      },
-      {
-        "ar": "جارٍ التحميل…",
-        "en": "Loading…",
-        "id": "Memuat…"
-      }
-    ]
+  "dark": {
+   "bg": "#0C1A13",
+   "surface": "#13271D",
+   "ink": "#F1EBD8",
+   "muted": "#A5B8AA",
+   "green": "#3C9468",
+   "green2": "#4FB07C",
+   "gold": "#D9B45B",
+   "goldSoft": "#3B3418",
+   "line": "#25402F",
+   "hero1": "#08140E",
+   "hero2": "#12301F"
   }
+ },
+ "hero": {
+  "badge": "☪ القارئ مختار الحاج",
+  "title1": "القرآن الكريم والآذان",
+  "title2": "بصوت",
+  "title3": "القارئ مختار الحاج",
+  "lead": "مصحف مكتوب كامل، تلاوات صوتية ومرئية، أوقات الصلاة والآذان واتجاه القبلة، وأذكار وأدعية — كل ذلك في مكان واحد.",
+  "btn1": "حمّل التطبيق",
+  "btn2": "استمع الآن",
+  "image": "img/reciter.jpg"
+ },
+ "featuresTitle": "أقسام الموقع والتطبيق",
+ "featuresSub": "كل ما تحتاجه في رحلتك مع كتاب الله",
+ "features": [
+  {
+   "route": "quran",
+   "icon": "📖",
+   "title": "المصحف المكتوب",
+   "text": "المصحف الكامل بخط المصحف العثماني مع بحث وتكبير للخط."
+  },
+  {
+   "route": "audio",
+   "icon": "🎧",
+   "title": "مصحف Mp3",
+   "text": "المصحف كاملًا بصوت القارئ مختار الحاج، من الفاتحة إلى الناس بالترتيب."
+  },
+  {
+   "route": "videos",
+   "icon": "🎬",
+   "title": "المرئيات",
+   "text": "تلاوات مرئية مختارة تُشغَّل مباشرة داخل الموقع."
+  },
+  {
+   "route": "prayer",
+   "icon": "🕌",
+   "title": "الصلاة والقبلة",
+   "text": "أوقات الصلاة بحسب موقعك مع العدّ التنازلي وبوصلة القبلة."
+  },
+  {
+   "route": "adhkar",
+   "icon": "📿",
+   "title": "الأذكار والأدعية",
+   "text": "أذكار الصباح والمساء والنوم وأدعية من القرآن والسنة مع سبحة إلكترونية."
+  },
+  {
+   "route": "download",
+   "icon": "📱",
+   "title": "تحميل التطبيق",
+   "text": "نسخة للآيفون والأندرويد للاستماع في أي وقت."
+  },
+  {
+   "route": "library",
+   "icon": "📚",
+   "title": "المكتبة الإسلامية",
+   "text": "أسماء الله الحسنى، الأربعون النووية، قصص الأنبياء، السيرة، الأحكام، الزكاة والتقويم الهجري."
+  },
+  {
+   "route": "asma",
+   "icon": "✨",
+   "title": "أسماء الله الحسنى",
+   "text": "الأسماء التسعة والتسعون مع معنى كل اسم، ومشاركتها كصور جميلة."
+  },
+  {
+   "route": "arbaeen",
+   "icon": "📜",
+   "title": "الأربعون النووية",
+   "text": "اثنان وأربعون حديثًا جامعًا مشكولة مع المصدر والفائدة."
+  },
+  {
+   "route": "khatma",
+   "icon": "🗓️",
+   "title": "ختمة القرآن",
+   "text": "حدّد مدة ختمتك فنقسّم لك الورد اليومي ونتابع تقدمك."
+  },
+  {
+   "route": "calendar",
+   "icon": "🌙",
+   "title": "التقويم الهجري",
+   "text": "تاريخ اليوم الهجري والمناسبات الإسلامية القادمة."
+  },
+  {
+   "route": "corner",
+   "icon": "🎙️",
+   "title": "ركن القارئ",
+   "text": "تلاوات مختارة، الأمسيات القادمة، أخبار القارئ، الدروس والخطب."
+  }
+ ],
+ "duas": [
+  {
+   "title": "دعاء (من القرآن)",
+   "text": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ"
+  },
+  {
+   "title": "دعاء (من القرآن)",
+   "text": "رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي"
+  },
+  {
+   "title": "دعاء (من القرآن)",
+   "text": "رَبِّ زِدْنِي عِلْمًا"
+  },
+  {
+   "title": "دعاء (من القرآن)",
+   "text": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ الْوَهَّابُ"
+  },
+  {
+   "title": "دعاء (نبوي)",
+   "text": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي"
+  },
+  {
+   "title": "دعاء (نبوي)",
+   "text": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ"
+  },
+  {
+   "title": "دعاء (نبوي)",
+   "text": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ"
+  }
+ ],
+ "download": {
+  "title": "حمّل التطبيق الآن",
+  "text": "استمع للمصحف كاملًا واقرأ وتابع أوقات الصلاة من هاتفك.",
+  "pageTitle": "القرآن في جيبك",
+  "pageText": "مصحف كامل، تلاوات بصوت القارئ مختار الحاج، أوقات الصلاة والقبلة، والأذكار — تعمل على هاتفك بسهولة.",
+  "appStoreUrl": "",
+  "playStoreUrl": "",
+  "apkUrl": ""
+ },
+ "socialTitle": "منصات القارئ",
+ "socialSub": "تابع جديد التلاوات على منصاتك المفضلة",
+ "social": [
+  {
+   "t": "يوتيوب",
+   "u": "https://www.youtube.com/@mukhtaralhajj",
+   "c": "#FF0000",
+   "i": "▶"
+  },
+  {
+   "t": "إنستغرام",
+   "u": "https://www.instagram.com/mukhtaralhajj",
+   "c": "#E1306C",
+   "i": "◎"
+  },
+  {
+   "t": "فيسبوك",
+   "u": "https://www.facebook.com/mukhtar.alhajj.2026",
+   "c": "#1877F2",
+   "i": "f"
+  },
+  {
+   "t": "يوتيوب ميوزك",
+   "u": "https://music.youtube.com/channel/UCncjXo_Q57MTpu4wYAISDww",
+   "c": "#FF4E45",
+   "i": "♫"
+  },
+  {
+   "t": "سبوتيفاي",
+   "u": "https://open.spotify.com/intl-ar/artist/7ATHPwYtWF5Zqf7k6jr4Xk",
+   "c": "#1DB954",
+   "i": "♪"
+  },
+  {
+   "t": "أنغامي",
+   "u": "https://play.anghami.com/artist/16685783",
+   "c": "#A238FF",
+   "i": "♬"
+  },
+  {
+   "t": "أبل ميوزك",
+   "u": "https://music.apple.com/us/artist/mukhtar-al-haaj/1662286166",
+   "c": "#FA2D48",
+   "i": "🎵"
+  },
+  {
+   "t": "أوديوماك",
+   "u": "https://audiomack.com/mukhtar-alhaaj",
+   "c": "#FFA200",
+   "i": "🎧"
+  }
+ ],
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=i8hxAc8CaCA",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=81boB8HebHE",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=oieQ-xymVGM",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=tOEtVOZheXI",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wgkbvWPbymE",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=xs0afZb-RsM",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=GAAXmFWw3I8",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=hh1gMOPQKJw",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=gKj4EIcTVjY",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=cibulqqXou0",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=xKLXu_YR-JQ",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=f6OCL-1gWBw",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=fa4bYSZTdn4",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=KCnC3qZooNQ",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=rRty9y5gqRg",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qGNgK8a0QBI",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Qwm1zaISUYY",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CGAxGYuPffY",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=WJGxBFgRIPU",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wf4V8bg6VGI",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=STYC-lt2nsY",
+   "title": "",
+   "category": "تلاوات"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wfejxBpq2-U",
+   "title": "",
+   "category": "تلاوات"
+  }
+ ],
+ "about": {
+  "title": "القارئ مختار الحاج",
+  "text": "يضم موقع «القارئ مختار الحاج» وتطبيقه المصحف كاملًا بصوت القارئ مختار الحاج، إلى جانب المصحف المكتوب والتلاوات المرئية وأوقات الصلاة واتجاه القبلة والأذكار والأدعية.",
+  "image": "img/reciter.jpg"
+ },
+ "footer": {
+  "text": "نص المصحف: tanzil.net • خط المصحف: مجمع الملك فهد لطباعة المصحف الشريف",
+  "copyright": "جميع الحقوق محفوظة • mukhtaralhajj.com"
+ },
+ "prayer": {
+  "label": "القاهرة",
+  "lat": 30.0444,
+  "lon": 31.2357,
+  "method": "Egyptian",
+  "madhab": "shafi"
+ },
+ "quran": {
+  "fontSize": 32,
+  "tajweed": true
+ },
+ "reciters": [],
+ "gallery": {
+  "title": "صور القارئ",
+  "sub": "لقطات ومعرض صور القارئ مختار الحاج",
+  "photos": [
+   {
+    "img": "img/reciter.jpg",
+    "caption": "القارئ مختار الحاج"
+   },
+   {
+    "img": "img/logo.jpg",
+    "caption": "شعار القارئ مختار الحاج"
+   },
+   {
+    "img": "img/gallery/01.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/02.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/03.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/04.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/05.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/06.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/07.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/08.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/09.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/10.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/11.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/12.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/13.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/14.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/15.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/16.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/17.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/18.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/19.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/20.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/21.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/22.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/23.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/24.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/25.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/26.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/27.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/28.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/29.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/30.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/31.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/32.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/33.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/34.jpg",
+    "caption": ""
+   },
+   {
+    "img": "img/gallery/35.jpg",
+    "caption": ""
+   }
+  ]
+ },
+ "selected": [
+  {
+   "title": "",
+   "url": "https://www.youtube.com/watch?v=i8hxAc8CaCA",
+   "cat": "تلاوات",
+   "note": ""
+  },
+  {
+   "title": "",
+   "url": "https://www.youtube.com/watch?v=81boB8HebHE",
+   "cat": "تلاوات",
+   "note": ""
+  },
+  {
+   "title": "",
+   "url": "https://www.youtube.com/watch?v=oieQ-xymVGM",
+   "cat": "تلاوات",
+   "note": ""
+  },
+  {
+   "title": "",
+   "url": "https://www.youtube.com/watch?v=tOEtVOZheXI",
+   "cat": "تلاوات",
+   "note": ""
+  },
+  {
+   "title": "",
+   "url": "https://www.youtube.com/watch?v=wgkbvWPbymE",
+   "cat": "تلاوات",
+   "note": ""
+  },
+  {
+   "title": "",
+   "url": "https://www.youtube.com/watch?v=xs0afZb-RsM",
+   "cat": "تلاوات",
+   "note": ""
+  }
+ ],
+ "events": [],
+ "news": [
+  {
+   "title": "إطلاق الموقع الجديد",
+   "date": "2026-12-22",
+   "text": "يسعدنا إطلاق الموقع الرسمي الجديد للقارئ مختار الحاج، وفيه المصحف المكتوب والتلاوات والأذكار وأوقات الصلاة والمكتبة الإسلامية. تابعونا للمزيد.",
+   "img": ""
+  }
+ ],
+ "lectures": [],
+ "contact": {
+  "intro": "يسعدنا تواصلكم واقتراحاتكم وطلباتكم.",
+  "email": "",
+  "whatsapp": ""
+ },
+ "faq": [
+  {
+   "q": "هل الموقع مجاني؟",
+   "a": "نعم، كل ما في الموقع مجاني لوجه الله تعالى."
+  },
+  {
+   "q": "هل يمكنني الاستماع للمصحف كاملًا بصوت القارئ؟",
+   "a": "نعم، من صفحة «مصحف Mp3» اختر السورة وستُشغَّل مباشرة، ويمكنك الانتقال بين السور من المشغّل."
+  },
+  {
+   "q": "كيف أحدّد موقعي لأوقات الصلاة؟",
+   "a": "من صفحة «الصلاة والقبلة» اضغط زر تحديد الموقع، أو اترك الموقع الافتراضي. تُحسب الأوقات داخل جهازك دون إرسال موقعك لأي جهة."
+  },
+  {
+   "q": "هل يعمل تنبيه الأذان والموقع مغلق؟",
+   "a": "ينبّهك الموقع عند دخول الوقت ما دامت صفحة الموقع مفتوحة في المتصفح. للتنبيه الدائم نوصي بتطبيق الهاتف."
+  },
+  {
+   "q": "كيف أحفظ موضع قراءتي في المصحف؟",
+   "a": "اضغط على أي آية في المصحف ثم اختر «علامة»، وستجد علاماتك في قسم «علاماتي» ويُحفظ آخر موضع قرأته تلقائيًا."
+  },
+  {
+   "q": "كيف أشارك آية أو ذكرًا؟",
+   "a": "اضغط زر «مشاركة» فتُنشأ صورة جميلة يمكنك إرسالها أو حفظها."
+  },
+  {
+   "q": "من أين مصدر نص المصحف والأذكار؟",
+   "a": "نص المصحف من مشروع tanzil.net، وأذكار حصن المسلم لسعيد بن علي القحطاني. وننصح بمراجعة الأصول عند الاستشهاد."
+  },
+  {
+   "q": "كيف أرسل اقتراحًا أو ملاحظة؟",
+   "a": "من صفحة «اقترح علينا» اكتب رسالتك واختر طريقة الإرسال."
+  }
+ ],
+ "support": {
+  "title": "ادعم استمرار هذا العمل",
+  "text": "الموقع والتطبيق مجانيان بالكامل لوجه الله تعالى. إن نفعك ما فيهما فشاركهما صدقةً جارية، ويمكنك دعم استمرارهما وتطويرهما بالتبرع الاختياري.",
+  "links": [
+   {
+    "t": "دعم خيري - Visa or Mastercard",
+    "u": "https://link.payoneer.com/Token?t=C06F70B82F0249819DF805D9961119C5&src=mobile"
+   },
+   {
+    "t": "دعم خيري - PayPal",
+    "u": "https://www.paypal.me/muslim2027"
+   }
+  ],
+  "accounts": []
+ },
+ "ads": {
+  "enabled": true,
+  "client": "",
+  "slot": ""
+ },
+ "promo": {
+  "title": "",
+  "text": "",
+  "img": "",
+  "url": ""
+ },
+ "appAds": {
+  "enabled": "on",
+  "test": "off",
+  "home": "on",
+  "more": "on",
+  "androidBanner": "ca-app-pub-3194278662926819/3122819213",
+  "iosBanner": ""
+ },
+ "i18n": {
+  "enabled": {
+   "en": "on",
+   "id": "on"
+  },
+  "verses": "on",
+  "items": [
+   {
+    "ar": "آي بي إم (مميّز)",
+    "en": "IBM Plex (featured)",
+    "id": "IBM Plex (unggulan)"
+   },
+   {
+    "ar": "آية اليوم",
+    "en": "Verse of the Day",
+    "id": "Ayat Hari Ini"
+   },
+   {
+    "ar": "أخبار",
+    "en": "News",
+    "id": "Berita"
+   },
+   {
+    "ar": "أخبار القارئ",
+    "en": "Reciter News",
+    "id": "Berita Qari"
+   },
+   {
+    "ar": "أخضر",
+    "en": "Green",
+    "id": "Hijau"
+   },
+   {
+    "ar": "أدخل سعر الذهب أولًا",
+    "en": "Enter the gold price first",
+    "id": "Masukkan harga emas dahulu"
+   },
+   {
+    "ar": "أدر هاتفك حتى يشير السهم إلى الأعلى",
+    "en": "Turn your phone until the arrow points up",
+    "id": "Putar ponsel hingga panah menunjuk ke atas"
+   },
+   {
+    "ar": "أدوات",
+    "en": "Tools",
+    "id": "Alat"
+   },
+   {
+    "ar": "أذكار",
+    "en": "Adhkar",
+    "id": "Zikir"
+   },
+   {
+    "ar": "أذكار الصباح",
+    "en": "Morning Adhkar",
+    "id": "Zikir Pagi"
+   },
+   {
+    "ar": "أريد أن أختم القرآن في",
+    "en": "I want to finish the Quran in",
+    "id": "Saya ingin khatam Al-Quran dalam"
+   },
+   {
+    "ar": "أسئلة فقهية",
+    "en": "Fiqh Questions",
+    "id": "Pertanyaan Fikih"
+   },
+   {
+    "ar": "أسماء الله الحسنى",
+    "en": "Names of Allah",
+    "id": "Asmaul Husna"
+   },
+   {
+    "ar": "أسود",
+    "en": "Black",
+    "id": "Hitam"
+   },
+   {
+    "ar": "أقسام أخرى",
+    "en": "Other Sections",
+    "id": "Bagian Lain"
+   },
+   {
+    "ar": "أم القرى",
+    "en": "Umm al-Qura",
+    "id": "Ummul Qura"
+   },
+   {
+    "ar": "أمريكا الشمالية",
+    "en": "North America",
+    "id": "Amerika Utara"
+   },
+   {
+    "ar": "أنت تواجه القبلة ✓",
+    "en": "You are facing the Qibla ✓",
+    "id": "Anda menghadap kiblat ✓"
+   },
+   {
+    "ar": "أوقات الصلاة والقبلة",
+    "en": "Prayer Times & Qibla",
+    "id": "Waktu Salat & Kiblat"
+   },
+   {
+    "ar": "إرسال",
+    "en": "Send",
+    "id": "Kirim"
+   },
+   {
+    "ar": "إزالة الإعلانات",
+    "en": "Remove Ads",
+    "id": "Hapus Iklan"
+   },
+   {
+    "ar": "إزالة الإعلانات (دفعة واحدة) / استعادة المشتريات",
+    "en": "Remove Ads (one-time) / Restore Purchases",
+    "id": "Hapus Iklan (sekali bayar) / Pulihkan Pembelian"
+   },
+   {
+    "ar": "إعادة البدء من اليوم",
+    "en": "Restart from today",
+    "id": "Mulai ulang dari hari ini"
+   },
+   {
+    "ar": "إعدادات المصحف",
+    "en": "Mushaf Settings",
+    "id": "Pengaturan Mushaf"
+   },
+   {
+    "ar": "إلغاء",
+    "en": "Cancel",
+    "id": "Batal"
+   },
+   {
+    "ar": "إنستغرام",
+    "en": "Instagram",
+    "id": "Instagram"
+   },
+   {
+    "ar": "ابحث عن سورة...",
+    "en": "Search for a surah...",
+    "id": "Cari surah..."
+   },
+   {
+    "ar": "ابحث في الأحاديث...",
+    "en": "Search hadiths...",
+    "id": "Cari hadis..."
+   },
+   {
+    "ar": "ابحث في الأذكار والأدعية...",
+    "en": "Search adhkar and duas...",
+    "id": "Cari zikir dan doa..."
+   },
+   {
+    "ar": "ابحث في الأسئلة...",
+    "en": "Search questions...",
+    "id": "Cari pertanyaan..."
+   },
+   {
+    "ar": "ابدأ الختمة اليوم",
+    "en": "Start the Khatma today",
+    "id": "Mulai khatam hari ini"
+   },
+   {
+    "ar": "ابدأ قراءة القرآن",
+    "en": "Start Reading Quran",
+    "id": "Mulai Membaca Al-Quran"
+   },
+   {
+    "ar": "ادعم التطبيق",
+    "en": "Support the App",
+    "id": "Dukung Aplikasi"
+   },
+   {
+    "ar": "ادفع مرة واحدة فقط، وتختفي الإعلانات نهائيًا من التطبيق، وتدعم استمراره وتطويره. لا اشتراك ولا تجديد.",
+    "en": "Pay once and ads disappear from the app for good, while supporting its continued development. No subscription, no renewal.",
+    "id": "Bayar sekali saja, iklan hilang selamanya dari aplikasi dan Anda mendukung pengembangannya. Tanpa langganan."
+   },
+   {
+    "ar": "استعادة مشترياتي السابقة",
+    "en": "Restore my previous purchases",
+    "id": "Pulihkan pembelian saya sebelumnya"
+   },
+   {
+    "ar": "استمتع بلا إعلانات للأبد",
+    "en": "Enjoy ad-free forever",
+    "id": "Nikmati tanpa iklan selamanya"
+   },
+   {
+    "ar": "استمع",
+    "en": "Listen",
+    "id": "Dengarkan"
+   },
+   {
+    "ar": "اضغط لعرض الحديث",
+    "en": "Tap to show the hadith",
+    "id": "Ketuk untuk menampilkan hadis"
+   },
+   {
+    "ar": "اضغط للإعادة",
+    "en": "Tap to reset",
+    "id": "Ketuk untuk mengulang"
+   },
+   {
+    "ar": "اضغط للعدّ",
+    "en": "Tap to count",
+    "id": "Ketuk untuk menghitung"
+   },
+   {
+    "ar": "اضغط للفتح",
+    "en": "Tap to unlock",
+    "id": "Ketuk untuk membuka"
+   },
+   {
+    "ar": "اضغط مطولًا على أي آية لإضافة علامة مرجعية",
+    "en": "Long-press any verse to add a bookmark",
+    "id": "Tekan lama pada ayat mana pun untuk menambah penanda"
+   },
+   {
+    "ar": "افتح التطبيق",
+    "en": "Open the app",
+    "id": "Buka aplikasi"
+   },
+   {
+    "ar": "افتح المصحف",
+    "en": "Open the Mushaf",
+    "id": "Buka Mushaf"
+   },
+   {
+    "ar": "اكتب رسالتك أو اقتراحك...",
+    "en": "Write your message or suggestion...",
+    "id": "Tulis pesan atau saran Anda..."
+   },
+   {
+    "ar": "الأجزاء",
+    "en": "Juz",
+    "id": "Juz"
+   },
+   {
+    "ar": "الأذان",
+    "en": "Adhan",
+    "id": "Azan"
+   },
+   {
+    "ar": "الأذان بصوت القارئ",
+    "en": "Adhan in the Reciter's Voice",
+    "id": "Azan dengan Suara Qari"
+   },
+   {
+    "ar": "الأذان بصوت القارئ مختار الحاج",
+    "en": "Adhan in the voice of Reciter Mokhtar El-Hag",
+    "id": "Azan dengan suara Qari Mukhtar al-Haj"
+   },
+   {
+    "ar": "الأذان بصوته",
+    "en": "Adhan in his voice",
+    "id": "Azan dengan suaranya"
+   },
+   {
+    "ar": "الأذكار",
+    "en": "Adhkar",
+    "id": "Zikir"
+   },
+   {
+    "ar": "الأذكار والأدعية",
+    "en": "Adhkar & Duas",
+    "id": "Zikir & Doa"
+   },
+   {
+    "ar": "الأربعون النووية",
+    "en": "The Forty Hadith of Nawawi",
+    "id": "Hadis Arbain Nawawi"
+   },
+   {
+    "ar": "الأسئلة الشائعة",
+    "en": "FAQ",
+    "id": "Pertanyaan Umum"
+   },
+   {
+    "ar": "الأقسام",
+    "en": "Sections",
+    "id": "Bagian"
+   },
+   {
+    "ar": "الإشعارات مغلقة",
+    "en": "Notifications are off",
+    "id": "Notifikasi nonaktif"
+   },
+   {
+    "ar": "الإصدار الأول",
+    "en": "First release",
+    "id": "Rilis pertama"
+   },
+   {
+    "ar": "الإعدادات",
+    "en": "Settings",
+    "id": "Pengaturan"
+   },
+   {
+    "ar": "التطبيق مقفل",
+    "en": "App is locked",
+    "id": "Aplikasi terkunci"
+   },
+   {
+    "ar": "التقويم",
+    "en": "Calendar",
+    "id": "Kalender"
+   },
+   {
+    "ar": "التقويم الهجري",
+    "en": "Hijri Calendar",
+    "id": "Kalender Hijriah"
+   },
+   {
+    "ar": "الثلث الأخير",
+    "en": "Last third of the night",
+    "id": "Sepertiga malam terakhir"
+   },
+   {
+    "ar": "الجمهور",
+    "en": "Majority",
+    "id": "Jumhur"
+   },
+   {
+    "ar": "الحديث",
+    "en": "Hadith",
+    "id": "Hadis"
+   },
+   {
+    "ar": "الحماية",
+    "en": "Security",
+    "id": "Keamanan"
+   },
+   {
+    "ar": "الدروس والمحاضرات",
+    "en": "Lessons & Lectures",
+    "id": "Pelajaran & Ceramah"
+   },
+   {
+    "ar": "الدعم",
+    "en": "Support",
+    "id": "Dukungan"
+   },
+   {
+    "ar": "الديون المستحقة عليك الآن",
+    "en": "Debts due now",
+    "id": "Utang yang jatuh tempo sekarang"
+   },
+   {
+    "ar": "الذهب (بالجرام)",
+    "en": "Gold (grams)",
+    "id": "Emas (gram)"
+   },
+   {
+    "ar": "الرئيسية",
+    "en": "Home",
+    "id": "Beranda"
+   },
+   {
+    "ar": "الزكاة ٢٫٥٪ بعد مرور الحول. للاستفسار راجع أهل العلم في بلدك.",
+    "en": "Zakat is 2.5% after one lunar year. Consult scholars in your country for details.",
+    "id": "Zakat 2,5% setelah berlalu satu haul. Tanyakan kepada ulama di negara Anda."
+   },
+   {
+    "ar": "السبحة",
+    "en": "Tasbih",
+    "id": "Tasbih"
+   },
+   {
+    "ar": "السبحة الإلكترونية",
+    "en": "Digital Tasbih",
+    "id": "Tasbih Digital"
+   },
+   {
+    "ar": "السنن الرواتب",
+    "en": "Rawatib Sunnahs",
+    "id": "Sunah Rawatib"
+   },
+   {
+    "ar": "السور",
+    "en": "Surahs",
+    "id": "Surah"
+   },
+   {
+    "ar": "السورة التالية",
+    "en": "Next Surah",
+    "id": "Surah Berikutnya"
+   },
+   {
+    "ar": "السورة غير موجودة",
+    "en": "Surah not found",
+    "id": "Surah tidak ditemukan"
+   },
+   {
+    "ar": "السيرة النبوية",
+    "en": "Prophetic Biography",
+    "id": "Sirah Nabawiyah"
+   },
+   {
+    "ar": "الشروق",
+    "en": "Sunrise",
+    "id": "Terbit"
+   },
+   {
+    "ar": "الصفحات",
+    "en": "Pages",
+    "id": "Halaman"
+   },
+   {
+    "ar": "الصفحة غير موجودة",
+    "en": "Page not found",
+    "id": "Halaman tidak ditemukan"
+   },
+   {
+    "ar": "الصلاة",
+    "en": "Prayer",
+    "id": "Salat"
+   },
+   {
+    "ar": "الصلاة والأذان",
+    "en": "Prayer & Adhan",
+    "id": "Salat & Azan"
+   },
+   {
+    "ar": "الصلوات",
+    "en": "Prayers",
+    "id": "Salat"
+   },
+   {
+    "ar": "الصوتيات",
+    "en": "Audio",
+    "id": "Audio"
+   },
+   {
+    "ar": "الظهر",
+    "en": "Dhuhr",
+    "id": "Zuhur"
+   },
+   {
+    "ar": "العشاء",
+    "en": "Isha",
+    "id": "Isya"
+   },
+   {
+    "ar": "العصر",
+    "en": "Asr",
+    "id": "Asar"
+   },
+   {
+    "ar": "العلامات المرجعية",
+    "en": "Bookmarks",
+    "id": "Penanda"
+   },
+   {
+    "ar": "الفجر",
+    "en": "Fajr",
+    "id": "Subuh"
+   },
+   {
+    "ar": "الفعاليات",
+    "en": "Events",
+    "id": "Acara"
+   },
+   {
+    "ar": "القارئ مختار الحاج",
+    "en": "Reciter Mokhtar El-Hag",
+    "id": "Qari Mukhtar al-Haj"
+   },
+   {
+    "ar": "القاهرة",
+    "en": "Cairo",
+    "id": "Kairo"
+   },
+   {
+    "ar": "القبلة",
+    "en": "Qibla",
+    "id": "Kiblat"
+   },
+   {
+    "ar": "القرآن",
+    "en": "Quran",
+    "id": "Al-Quran"
+   },
+   {
+    "ar": "القرآن والأذكار",
+    "en": "Quran & Adhkar",
+    "id": "Al-Quran & Zikir"
+   },
+   {
+    "ar": "الكل",
+    "en": "All",
+    "id": "Semua"
+   },
+   {
+    "ar": "الكويت",
+    "en": "Kuwait",
+    "id": "Kuwait"
+   },
+   {
+    "ar": "اللَّه",
+    "en": "Allah",
+    "id": "Allah"
+   },
+   {
+    "ar": "المذهب (وقت العصر)",
+    "en": "School of thought (Asr time)",
+    "id": "Mazhab (waktu Asar)"
+   },
+   {
+    "ar": "المرئيات",
+    "en": "Videos",
+    "id": "Video"
+   },
+   {
+    "ar": "المرعي",
+    "en": "Al-Mar'i",
+    "id": "Al-Mar'i"
+   },
+   {
+    "ar": "المزيد",
+    "en": "More",
+    "id": "Lainnya"
+   },
+   {
+    "ar": "المصحف",
+    "en": "Mushaf",
+    "id": "Mushaf"
+   },
+   {
+    "ar": "المصحف الشريف",
+    "en": "The Noble Quran",
+    "id": "Al-Quran Mulia"
+   },
+   {
+    "ar": "المصحف بخط المجمّع",
+    "en": "Mushaf in the Complex's script",
+    "id": "Mushaf dengan khat Kompleks"
+   },
+   {
+    "ar": "المصحف كاملًا بصوته",
+    "en": "The full Quran in his voice",
+    "id": "Al-Quran lengkap dengan suaranya"
+   },
+   {
+    "ar": "المغرب",
+    "en": "Maghrib",
+    "id": "Magrib"
+   },
+   {
+    "ar": "المكتبة الإسلامية",
+    "en": "Islamic Library",
+    "id": "Perpustakaan Islam"
+   },
+   {
+    "ar": "المكتبة المرئية فارغة",
+    "en": "The video library is empty",
+    "id": "Pustaka video masih kosong"
+   },
+   {
+    "ar": "المكتبة والأدوات",
+    "en": "Library & Tools",
+    "id": "Pustaka & Alat"
+   },
+   {
+    "ar": "المناسبات القادمة",
+    "en": "Upcoming Occasions",
+    "id": "Peristiwa Mendatang"
+   },
+   {
+    "ar": "النتيجة",
+    "en": "Result",
+    "id": "Hasil"
+   },
+   {
+    "ar": "النقد والمدخرات",
+    "en": "Cash & Savings",
+    "id": "Uang Tunai & Tabungan"
+   },
+   {
+    "ar": "الهيئة المصرية",
+    "en": "Egyptian General Authority",
+    "id": "Otoritas Mesir"
+   },
+   {
+    "ar": "الوضع الليلي",
+    "en": "Night mode",
+    "id": "Mode malam"
+   },
+   {
+    "ar": "اليوم",
+    "en": "Today",
+    "id": "Hari ini"
+   },
+   {
+    "ar": "بدون إعلانات",
+    "en": "Ad-free",
+    "id": "Tanpa iklan"
+   },
+   {
+    "ar": "تأكيد تفعيل القفل",
+    "en": "Confirm enabling the lock",
+    "id": "Konfirmasi pengaktifan kunci"
+   },
+   {
+    "ar": "تابعنا",
+    "en": "Follow Us",
+    "id": "Ikuti Kami"
+   },
+   {
+    "ar": "تجوّل",
+    "en": "Explore",
+    "id": "Jelajahi"
+   },
+   {
+    "ar": "تشغيل الأذان كاملًا الآن (تجربة)",
+    "en": "Play full adhan now (test)",
+    "id": "Putar azan penuh sekarang (uji coba)"
+   },
+   {
+    "ar": "تصفير",
+    "en": "Reset",
+    "id": "Setel ulang"
+   },
+   {
+    "ar": "تصفّح",
+    "en": "Browse",
+    "id": "Telusuri"
+   },
+   {
+    "ar": "تعذّر تحديد الموقع، تم استخدام القاهرة.",
+    "en": "Could not get your location; Cairo is used.",
+    "id": "Lokasi tidak dapat ditentukan; Kairo digunakan."
+   },
+   {
+    "ar": "تعذّر قراءة البوصلة على هذا الجهاز.",
+    "en": "The compass cannot be read on this device.",
+    "id": "Kompas tidak dapat dibaca di perangkat ini."
+   },
+   {
+    "ar": "تفعيل الأذان عند دخول الوقت",
+    "en": "Play adhan at prayer time",
+    "id": "Aktifkan azan saat masuk waktu"
+   },
+   {
+    "ar": "تقبّل الله منك ✓",
+    "en": "May Allah accept it from you ✓",
+    "id": "Semoga Allah menerima amalmu ✓"
+   },
+   {
+    "ar": "تلاوات على يوتيوب",
+    "en": "Recitations on YouTube",
+    "id": "Tilawah di YouTube"
+   },
+   {
+    "ar": "تلاوات مختارة",
+    "en": "Selected Recitations",
+    "id": "Tilawah Pilihan"
+   },
+   {
+    "ar": "تلاوة للقارئ مختار الحاج",
+    "en": "Recitation by Mokhtar El-Hag",
+    "id": "Tilawah oleh Qari Mukhtar al-Haj"
+   },
+   {
+    "ar": "تم",
+    "en": "Done",
+    "id": "Selesai"
+   },
+   {
+    "ar": "تنبيه عند كل صلاة",
+    "en": "Alert at every prayer",
+    "id": "Peringatan setiap salat"
+   },
+   {
+    "ar": "تواصل معنا",
+    "en": "Contact Us",
+    "id": "Hubungi Kami"
+   },
+   {
+    "ar": "جارٍ المعالجة…",
+    "en": "Processing…",
+    "id": "Memproses…"
+   },
+   {
+    "ar": "جارٍ تحديد الموقع…",
+    "en": "Locating…",
+    "id": "Menentukan lokasi…"
+   },
+   {
+    "ar": "جارٍ تحديد موقعك...",
+    "en": "Finding your location...",
+    "id": "Menentukan lokasi Anda..."
+   },
+   {
+    "ar": "جارٍ قراءة البوصلة...",
+    "en": "Reading the compass...",
+    "id": "Membaca kompas..."
+   },
+   {
+    "ar": "جزاك الله خيرًا على دعمك. لن تظهر لك الإعلانات بعد الآن على هذا الحساب.",
+    "en": "May Allah reward you for your support. Ads will no longer appear on this account.",
+    "id": "Jazakallahu khairan atas dukungan Anda. Iklan tidak akan muncul lagi di akun ini."
+   },
+   {
+    "ar": "حاسبة الزكاة",
+    "en": "Zakat Calculator",
+    "id": "Kalkulator Zakat"
+   },
+   {
+    "ar": "حجم الخط",
+    "en": "Font size",
+    "id": "Ukuran font"
+   },
+   {
+    "ar": "حنفي",
+    "en": "Hanafi",
+    "id": "Hanafi"
+   },
+   {
+    "ar": "حول التطبيق",
+    "en": "About the App",
+    "id": "Tentang Aplikasi"
+   },
+   {
+    "ar": "ختمة",
+    "en": "Khatma",
+    "id": "Khatam"
+   },
+   {
+    "ar": "خطوط التطبيق",
+    "en": "App fonts",
+    "id": "Font aplikasi"
+   },
+   {
+    "ar": "دبي",
+    "en": "Dubai",
+    "id": "Dubai"
+   },
+   {
+    "ar": "دروس ومحاضرات",
+    "en": "Lessons & Lectures",
+    "id": "Pelajaran & Ceramah"
+   },
+   {
+    "ar": "رابط يوتيوب غير صالح.",
+    "en": "Invalid YouTube link.",
+    "id": "Tautan YouTube tidak valid."
+   },
+   {
+    "ar": "رابطة العالم الإسلامي",
+    "en": "Muslim World League",
+    "id": "Liga Dunia Muslim"
+   },
+   {
+    "ar": "رقم الإصدار",
+    "en": "Version number",
+    "id": "Nomor versi"
+   },
+   {
+    "ar": "ركن القارئ",
+    "en": "Reciter's Corner",
+    "id": "Sudut Qari"
+   },
+   {
+    "ar": "رمز الهاتف",
+    "en": "Phone code",
+    "id": "Kode ponsel"
+   },
+   {
+    "ar": "رملي",
+    "en": "Sand",
+    "id": "Pasir"
+   },
+   {
+    "ar": "ريديكس",
+    "en": "Readex",
+    "id": "Readex"
+   },
+   {
+    "ar": "زمردي",
+    "en": "Emerald",
+    "id": "Zamrud"
+   },
+   {
+    "ar": "ساهم في استمرار هذا العمل لوجه الله",
+    "en": "Help keep this work going for the sake of Allah",
+    "id": "Bantu kelangsungan karya ini karena Allah"
+   },
+   {
+    "ar": "سبوتيفاي",
+    "en": "Spotify",
+    "id": "Spotify"
+   },
+   {
+    "ar": "سعر جرام الذهب عيار ٢٤ اليوم (بعملتك)",
+    "en": "Today's 24K gold price per gram (your currency)",
+    "id": "Harga emas 24K per gram hari ini (mata uang Anda)"
+   },
+   {
+    "ar": "صلاة الضحى",
+    "en": "Duha Prayer",
+    "id": "Salat Duha"
+   },
+   {
+    "ar": "صوتيات القارئ",
+    "en": "Reciter's Audio",
+    "id": "Audio Qari"
+   },
+   {
+    "ar": "صور القارئ",
+    "en": "Reciter's Photos",
+    "id": "Foto Qari"
+   },
+   {
+    "ar": "طريقة الحساب",
+    "en": "Calculation method",
+    "id": "Metode perhitungan"
+   },
+   {
+    "ar": "عدّاد التسبيح",
+    "en": "Tasbih Counter",
+    "id": "Penghitung Tasbih"
+   },
+   {
+    "ar": "عروض التجارة",
+    "en": "Trade goods",
+    "id": "Barang dagangan"
+   },
+   {
+    "ar": "عن القارئ",
+    "en": "About the Reciter",
+    "id": "Tentang Qari"
+   },
+   {
+    "ar": "غير متاح",
+    "en": "Unavailable",
+    "id": "Tidak tersedia"
+   },
+   {
+    "ar": "فاتح",
+    "en": "Light",
+    "id": "Terang"
+   },
+   {
+    "ar": "فتح الرابط ›",
+    "en": "Open link ›",
+    "id": "Buka tautan ›"
+   },
+   {
+    "ar": "فتح القفل",
+    "en": "Unlock",
+    "id": "Buka kunci"
+   },
+   {
+    "ar": "فتح في يوتيوب",
+    "en": "Open in YouTube",
+    "id": "Buka di YouTube"
+   },
+   {
+    "ar": "فعاليات",
+    "en": "Events",
+    "id": "Acara"
+   },
+   {
+    "ar": "فعّل إذن الإشعارات للتطبيق من إعدادات الهاتف ليعمل الأذان.",
+    "en": "Enable notifications for the app in your phone settings so the adhan works.",
+    "id": "Aktifkan izin notifikasi aplikasi di pengaturan ponsel agar azan berfungsi."
+   },
+   {
+    "ar": "فعّل البصمة أو رمز القفل في إعدادات هاتفك أولًا.",
+    "en": "Enable fingerprint or a lock code in your phone settings first.",
+    "id": "Aktifkan sidik jari atau kode kunci di pengaturan ponsel terlebih dahulu."
+   },
+   {
+    "ar": "فيسبوك",
+    "en": "Facebook",
+    "id": "Facebook"
+   },
+   {
+    "ar": "قصص الأنبياء",
+    "en": "Stories of the Prophets",
+    "id": "Kisah Para Nabi"
+   },
+   {
+    "ar": "قطر",
+    "en": "Qatar",
+    "id": "Qatar"
+   },
+   {
+    "ar": "قفل التطبيق بالبصمة أو الوجه",
+    "en": "Lock the app with fingerprint or face",
+    "id": "Kunci aplikasi dengan sidik jari atau wajah"
+   },
+   {
+    "ar": "قيمة الفضة",
+    "en": "Silver value",
+    "id": "Nilai perak"
+   },
+   {
+    "ar": "قيّم التطبيق في المتجر",
+    "en": "Rate the app in the store",
+    "id": "Beri nilai aplikasi di toko"
+   },
+   {
+    "ar": "كراتشي",
+    "en": "Karachi",
+    "id": "Karachi"
+   },
+   {
+    "ar": "لا توجد أخبار حاليًا",
+    "en": "No news right now",
+    "id": "Belum ada berita"
+   },
+   {
+    "ar": "لا توجد علامات بعد. اضغط مطولًا على آية في المصحف لحفظها.",
+    "en": "No bookmarks yet. Long-press a verse in the Mushaf to save it.",
+    "id": "Belum ada penanda. Tekan lama pada ayat di Mushaf untuk menyimpannya."
+   },
+   {
+    "ar": "لا توجد فعاليات قادمة حاليًا",
+    "en": "No upcoming events",
+    "id": "Belum ada acara mendatang"
+   },
+   {
+    "ar": "لا توجد نتائج",
+    "en": "No results",
+    "id": "Tidak ada hasil"
+   },
+   {
+    "ar": "لم تُضف دروس بعد",
+    "en": "No lessons added yet",
+    "id": "Belum ada pelajaran"
+   },
+   {
+    "ar": "لم تُضَف الملفات الصوتية بعد",
+    "en": "No audio files added yet",
+    "id": "Belum ada file audio"
+   },
+   {
+    "ar": "لم يبلغ النصاب، لا زكاة عليك",
+    "en": "Below the nisab; no zakat is due",
+    "id": "Belum mencapai nisab; tidak wajib zakat"
+   },
+   {
+    "ar": "لم يتم السماح بالوصول للموقع، تم استخدام القاهرة. يمكنك تفعيل الإذن من إعدادات الجهاز.",
+    "en": "Location access was not allowed; Cairo is used. You can enable it in device settings.",
+    "id": "Akses lokasi tidak diizinkan; Kairo digunakan. Anda bisa mengaktifkannya di pengaturan perangkat."
+   },
+   {
+    "ar": "ليلي",
+    "en": "Night",
+    "id": "Malam"
+   },
+   {
+    "ar": "متابعة القراءة",
+    "en": "Continue Reading",
+    "id": "Lanjutkan Membaca"
+   },
+   {
+    "ar": "مخطط الختمة",
+    "en": "Khatma Planner",
+    "id": "Perencana Khatam"
+   },
+   {
+    "ar": "مدنية",
+    "en": "Medinan",
+    "id": "Madaniyah"
+   },
+   {
+    "ar": "مشاركة آية اليوم",
+    "en": "Share the Verse of the Day",
+    "id": "Bagikan Ayat Hari Ini"
+   },
+   {
+    "ar": "مشاركة كصورة",
+    "en": "Share as image",
+    "id": "Bagikan sebagai gambar"
+   },
+   {
+    "ar": "مشاركة نص",
+    "en": "Share text",
+    "id": "Bagikan teks"
+   },
+   {
+    "ar": "مظهر التطبيق",
+    "en": "App appearance",
+    "id": "Tampilan aplikasi"
+   },
+   {
+    "ar": "معلومة مهمة",
+    "en": "Important note",
+    "id": "Info penting"
+   },
+   {
+    "ar": "مكية",
+    "en": "Meccan",
+    "id": "Makkiyah"
+   },
+   {
+    "ar": "ملاحظة: الشراء لا يعمل داخل Expo Go، يعمل في نسخة المتجر.",
+    "en": "Note: purchases don't work in Expo Go; they work in the store version.",
+    "id": "Catatan: pembelian tidak berfungsi di Expo Go, hanya di versi toko."
+   },
+   {
+    "ar": "منتصف الليل",
+    "en": "Midnight",
+    "id": "Tengah malam"
+   },
+   {
+    "ar": "منصات القارئ مختار الحاج",
+    "en": "Reciter's Platforms",
+    "id": "Platform Qari"
+   },
+   {
+    "ar": "موقعك الحالي",
+    "en": "Your current location",
+    "id": "Lokasi Anda saat ini"
+   },
+   {
+    "ar": "نسختك بدون إعلانات",
+    "en": "Your ad-free version",
+    "id": "Versi Anda tanpa iklan"
+   },
+   {
+    "ar": "نعناعي",
+    "en": "Mint",
+    "id": "Mint"
+   },
+   {
+    "ar": "وردك اليومي",
+    "en": "Your daily portion",
+    "id": "Wirid harian Anda"
+   },
+   {
+    "ar": "يوتيوب",
+    "en": "YouTube",
+    "id": "YouTube"
+   },
+   {
+    "ar": "يوتيوب ميوزك",
+    "en": "YouTube Music",
+    "id": "YouTube Music"
+   },
+   {
+    "ar": "١١٤ سورة بخط المصحف",
+    "en": "114 surahs in Mushaf script",
+    "id": "114 surah dengan khat Mushaf"
+   },
+   {
+    "ar": "أبل ميوزك",
+    "en": "Apple Music",
+    "id": "Apple Music"
+   },
+   {
+    "ar": "أنغامي",
+    "en": "Anghami",
+    "id": "Anghami"
+   },
+   {
+    "ar": "أوديوماك",
+    "en": "Audiomack",
+    "id": "Audiomack"
+   },
+   {
+    "ar": "شارك التطبيق (صدقة جارية)",
+    "en": "Share the app (ongoing charity)",
+    "id": "Bagikan aplikasi (sedekah jariyah)"
+   },
+   {
+    "ar": "صدقة جارية: شارك التطبيق أو ادعمه",
+    "en": "Ongoing charity: share or support the app",
+    "id": "Sedekah jariyah: bagikan atau dukung aplikasi"
+   },
+   {
+    "ar": "مصحف Mp3",
+    "en": "Mp3 Quran",
+    "id": "Quran Mp3"
+   },
+   {
+    "ar": "الصلاة والقبلة",
+    "en": "Prayer & Qibla",
+    "id": "Salat & Kiblat"
+   },
+   {
+    "ar": "تحميل التطبيق",
+    "en": "Download the App",
+    "id": "Unduh Aplikasi"
+   },
+   {
+    "ar": "ادعم",
+    "en": "Support",
+    "id": "Dukung"
+   },
+   {
+    "ar": "❤ ادعم الموقع",
+    "en": "❤ Support the website",
+    "id": "❤ Dukung situs"
+   },
+   {
+    "ar": "سياسة الخصوصية",
+    "en": "Privacy Policy",
+    "id": "Kebijakan Privasi"
+   },
+   {
+    "ar": "جميع الحقوق محفوظة • mukhtaralhajj.com",
+    "en": "All rights reserved • mukhtaralhajj.com",
+    "id": "Hak cipta dilindungi • mukhtaralhajj.com"
+   },
+   {
+    "ar": "نص المصحف: tanzil.net • خط المصحف: مجمع الملك فهد لطباعة المصحف الشريف",
+    "en": "Quran text: tanzil.net • Font: King Fahd Complex for the Printing of the Holy Quran",
+    "id": "Teks Al-Quran: tanzil.net • Font: Kompleks Percetakan Al-Quran Raja Fahd"
+   },
+   {
+    "ar": "القرآن الكريم",
+    "en": "The Holy Quran",
+    "id": "Al-Quran Al-Karim"
+   },
+   {
+    "ar": "ختمة القرآن",
+    "en": "Quran Khatma",
+    "id": "Khatam Al-Quran"
+   },
+   {
+    "ar": "رواه مسلم",
+    "en": "Narrated by Muslim",
+    "id": "Diriwayatkan oleh Muslim"
+   },
+   {
+    "ar": "منصات القارئ",
+    "en": "Reciter's Platforms",
+    "id": "Platform Qari"
+   },
+   {
+    "ar": "تلاوات",
+    "en": "Recitations",
+    "id": "Tilawah"
+   },
+   {
+    "ar": "المناسبات والأمسيات",
+    "en": "Events & Evenings",
+    "id": "Acara & Malam Pengajian"
+   },
+   {
+    "ar": "الدروس والخطب",
+    "en": "Lessons & Sermons",
+    "id": "Pelajaran & Khutbah"
+   },
+   {
+    "ar": "حمّل التطبيق",
+    "en": "Download the App",
+    "id": "Unduh Aplikasi"
+   },
+   {
+    "ar": "استمع الآن",
+    "en": "Listen Now",
+    "id": "Dengarkan Sekarang"
+   },
+   {
+    "ar": "أقسام الموقع والتطبيق",
+    "en": "Website & App Sections",
+    "id": "Bagian Situs & Aplikasi"
+   },
+   {
+    "ar": "كل ما تحتاجه في رحلتك مع كتاب الله",
+    "en": "Everything you need on your journey with the Book of Allah",
+    "id": "Semua yang Anda butuhkan dalam perjalanan bersama Kitabullah"
+   },
+   {
+    "ar": "المصحف المكتوب",
+    "en": "The Written Mushaf",
+    "id": "Mushaf Tertulis"
+   },
+   {
+    "ar": "المصحف الكامل بخط المصحف العثماني مع بحث وتكبير للخط.",
+    "en": "The complete Quran in Uthmani script with search and font zoom.",
+    "id": "Al-Quran lengkap dengan khat Utsmani, dilengkapi pencarian dan pembesaran font."
+   },
+   {
+    "ar": "المصحف كاملًا بصوت القارئ مختار الحاج، من الفاتحة إلى الناس بالترتيب.",
+    "en": "The full Quran in the voice of Mokhtar El-Hag, from Al-Fatiha to An-Nas.",
+    "id": "Al-Quran lengkap dengan suara Qari Mukhtar al-Haj, dari Al-Fatihah hingga An-Nas."
+   },
+   {
+    "ar": "تلاوات مرئية مختارة تُشغَّل مباشرة داخل الموقع.",
+    "en": "Selected video recitations played right on the site.",
+    "id": "Tilawah video pilihan yang diputar langsung di situs."
+   },
+   {
+    "ar": "أوقات الصلاة بحسب موقعك مع العدّ التنازلي وبوصلة القبلة.",
+    "en": "Prayer times for your location with a countdown and Qibla compass.",
+    "id": "Waktu salat sesuai lokasi Anda dengan hitung mundur dan kompas kiblat."
+   },
+   {
+    "ar": "أذكار الصباح والمساء والنوم وأدعية من القرآن والسنة مع سبحة إلكترونية.",
+    "en": "Morning, evening and sleep adhkar and duas from the Quran and Sunnah, with a digital tasbih.",
+    "id": "Zikir pagi, petang, tidur dan doa dari Al-Quran dan Sunnah, dengan tasbih digital."
+   },
+   {
+    "ar": "نسخة للآيفون والأندرويد للاستماع في أي وقت.",
+    "en": "iPhone and Android versions to listen anytime.",
+    "id": "Versi iPhone dan Android untuk mendengarkan kapan saja."
+   },
+   {
+    "ar": "الأسماء التسعة والتسعون مع معنى كل اسم، ومشاركتها كصور جميلة.",
+    "en": "The 99 names with the meaning of each, shareable as beautiful images.",
+    "id": "99 nama dengan makna masing-masing, dapat dibagikan sebagai gambar indah."
+   },
+   {
+    "ar": "اثنان وأربعون حديثًا جامعًا مشكولة مع المصدر والفائدة.",
+    "en": "Forty-two comprehensive hadiths, vocalized with source and benefits.",
+    "id": "Empat puluh dua hadis lengkap berharakat beserta sumber dan faedahnya."
+   },
+   {
+    "ar": "السورة التالية ←",
+    "en": "Next Surah ←",
+    "id": "Surah Berikutnya ←"
+   },
+   {
+    "ar": "→ السورة السابقة",
+    "en": "→ Previous Surah",
+    "id": "→ Surah Sebelumnya"
+   },
+   {
+    "ar": "◀ مفاتيح التجويد",
+    "en": "◀ Tajweed key",
+    "id": "◀ Kunci Tajwid"
+   },
+   {
+    "ar": "إظهار ألوان التجويد",
+    "en": "Show Tajweed colors",
+    "id": "Tampilkan warna Tajwid"
+   },
+   {
+    "ar": "▶ شغّل من الفاتحة",
+    "en": "▶ Play from Al-Fatiha",
+    "id": "▶ Putar dari Al-Fatihah"
+   },
+   {
+    "ar": "🖼 مشاركة",
+    "en": "🖼 Share",
+    "id": "🖼 Bagikan"
+   },
+   {
+    "ar": "قريبًا على",
+    "en": "Coming soon on",
+    "id": "Segera hadir di"
+   },
+   {
+    "ar": "بصوت",
+    "en": "In the voice of",
+    "id": "Dengan suara"
+   },
+   {
+    "ar": "تلاوة بصوت القارئ مختار الحاج",
+    "en": "Recitation by Mokhtar El-Hag",
+    "id": "Tilawah oleh Qari Mukhtar al-Haj"
+   },
+   {
+    "ar": "☪ القارئ مختار الحاج",
+    "en": "☪ Reciter Mokhtar El-Hag",
+    "id": "☪ Qari Mukhtar al-Haj"
+   },
+   {
+    "ar": "الفجر القادمة",
+    "en": "Next: Fajr",
+    "id": "Berikutnya: Subuh"
+   },
+   {
+    "ar": "عودة",
+    "en": "Back",
+    "id": "Kembali"
+   },
+   {
+    "ar": "تصغير الخط",
+    "en": "Smaller font",
+    "id": "Perkecil font"
+   },
+   {
+    "ar": "تكبير الخط",
+    "en": "Larger font",
+    "id": "Perbesar font"
+   },
+   {
+    "ar": "تبديل المظهر",
+    "en": "Toggle theme",
+    "id": "Ganti tema"
+   },
+   {
+    "ar": "بحث في الموقع",
+    "en": "Search the site",
+    "id": "Cari di situs"
+   },
+   {
+    "ar": "القائمة الرئيسية",
+    "en": "Main menu",
+    "id": "Menu utama"
+   },
+   {
+    "ar": "ترجمة الآيات:",
+    "en": "Verse translation:",
+    "id": "Terjemahan ayat:"
+   },
+   {
+    "ar": "بدون ترجمة",
+    "en": "No translation",
+    "id": "Tanpa terjemahan"
+   },
+   {
+    "ar": "ترجمة الآيات",
+    "en": "Verse translation",
+    "id": "Terjemahan ayat"
+   },
+   {
+    "ar": "ترجمة الآيات تحت كل آية",
+    "en": "Translation under each verse",
+    "id": "Terjemahan di bawah setiap ayat"
+   },
+   {
+    "ar": "حسب لغة الواجهة",
+    "en": "Same as app language",
+    "id": "Sesuai bahasa aplikasi"
+   },
+   {
+    "ar": "التفاسير",
+    "en": "Tafsir Books",
+    "id": "Kitab Tafsir"
+   },
+   {
+    "ar": "الروايات",
+    "en": "Riwayat (Readings)",
+    "id": "Riwayat (Qiraat)"
+   },
+   {
+    "ar": "روايات القرآن",
+    "en": "Quran Riwayat",
+    "id": "Riwayat Al-Quran"
+   },
+   {
+    "ar": "سور القرآن",
+    "en": "Surahs of the Quran",
+    "id": "Surah Al-Quran"
+   },
+   {
+    "ar": "أجزاء القرآن",
+    "en": "Juz of the Quran",
+    "id": "Juz Al-Quran"
+   },
+   {
+    "ar": "آيات القرآن",
+    "en": "Verses of the Quran",
+    "id": "Ayat Al-Quran"
+   },
+   {
+    "ar": "أحزاب القرآن",
+    "en": "Hizb of the Quran",
+    "id": "Hizb Al-Quran"
+   },
+   {
+    "ar": "تفسير القرآن بكل اللغات",
+    "en": "Quran Tafsir in all languages",
+    "id": "Tafsir Al-Quran dalam semua bahasa"
+   },
+   {
+    "ar": "تراجم القرآن بكل اللغات",
+    "en": "Quran translations in all languages",
+    "id": "Terjemahan Al-Quran dalam semua bahasa"
+   },
+   {
+    "ar": "إعراب القرآن",
+    "en": "Quran Grammar (I'rab)",
+    "id": "I'rab Al-Quran"
+   },
+   {
+    "ar": "فضائل سور القرآن",
+    "en": "Virtues of the Surahs",
+    "id": "Keutamaan Surah Al-Quran"
+   },
+   {
+    "ar": "مواضيع الآيات",
+    "en": "Topics of the Verses",
+    "id": "Topik Ayat"
+   },
+   {
+    "ar": "اذهب",
+    "en": "Go",
+    "id": "Pergi"
+   },
+   {
+    "ar": "اللغة",
+    "en": "Language",
+    "id": "Bahasa"
+   },
+   {
+    "ar": "الكتاب",
+    "en": "Book",
+    "id": "Kitab"
+   },
+   {
+    "ar": "السورة",
+    "en": "Surah",
+    "id": "Surah"
+   },
+   {
+    "ar": "الرواية",
+    "en": "Riwayah",
+    "id": "Riwayah"
+   },
+   {
+    "ar": "جارٍ التحميل…",
+    "en": "Loading…",
+    "id": "Memuat…"
+   }
+  ]
+ }
 }
