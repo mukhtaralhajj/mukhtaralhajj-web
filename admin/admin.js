@@ -111,6 +111,10 @@ function field(label, path, o = {}) {
   else input = `<input type="${t === 'url' ? 'url' : 'text'}" ${num} ${t === 'url' || o.ltr || o.num ? 'dir="ltr"' : ''} data-path="${path}" value="${esc(v)}" ${o.ph ? `placeholder="${esc(o.ph)}"` : ''}>`;
   return `<div class="field"><label>${label}</label>${input}${o.hint ? `<div class="hint">${o.hint}</div>` : ''}</div>`;
 }
+function sel(label, path, opts, hint) {
+  const v = getP(cfg, path) ?? opts[0][0];
+  return `<div class="field"><label>${label}</label><select data-path="${path}">${opts.map(([k, t]) => `<option value="${k}" ${k === v ? 'selected' : ''}>${t}</option>`).join('')}</select>${hint ? `<div class="hint">${hint}</div>` : ''}</div>`;
+}
 const prefix = (p) => (/^(https?:|data:|blob:)/.test(p) ? p : '../' + p);
 const box = (title, inner) => `<div class="postbox"><h2>${title}</h2><div class="inside">${inner}</div></div>`;
 
@@ -216,6 +220,11 @@ P.support = () => `<h1>الدعم والإعلانات</h1><p class="lead">تت�
   <h2 style="margin:18px 0 6px">أرقام حسابات / محافظ</h2><p class="lead">مثل فودافون كاش أو حساب بنكي، مع زر نسخ للزائر.</p>
   ${repeater('support.accounts', { kind: 'sacc', addLabel: 'إضافة حساب', title: (l, i) => `${i + 1}. ${l.t || 'حساب'}`, fields: (p) => `${field('الاسم', p + '.t')}${field('الرقم', p + '.v', { ltr: true })}` })}
   ${box('إعلانات Google AdSense', `<p class="lead">بعد قبول موقعك في adsense.google.com انسخ «معرّف الناشر» (يبدأ بـ ca-pub-) هنا. اترك الحقل فارغًا لإيقاف الإعلانات.</p><div class="grid2">${field('معرّف الناشر', 'ads.client', { ltr: true, ph: 'ca-pub-1234567890123456' })}${field('رقم وحدة الإعلان (اختياري)', 'ads.slot', { ltr: true, ph: '1234567890' })}</div>`)}
+  ${box('إعلانات التطبيق (AdMob)', `<p class="lead">تحكّم في إعلانات تطبيق الجوال من هنا، وتصل التغييرات للتطبيق تلقائيًا عند فتحه بدون إعادة بناء. من اشترى «إزالة الإعلانات» لا تظهر له أبدًا. التغييرات في المعرّفات الحقيقية تتطلب أن تكون قد أضفت App ID في app.json قبل البناء.</p>
+    <div class="grid2">${sel('الإعلانات في التطبيق', 'appAds.enabled', [['on', 'مفعّلة'], ['off', 'متوقفة تمامًا']], 'اختر «متوقفة» لإخفائها عن كل المستخدمين فورًا.')}${sel('وضع الاختبار', 'appAds.test', [['on', 'إعلانات اختبار (بدون أرباح)'], ['off', 'إعلانات حقيقية']], 'ابقِه على الاختبار حتى تضع معرّفاتك الحقيقية.')}</div>
+    <div class="grid2">${sel('بانر الصفحة الرئيسية', 'appAds.home', [['on', 'يظهر'], ['off', 'مخفي']])}${sel('بانر صفحة «المزيد»', 'appAds.more', [['on', 'يظهر'], ['off', 'مخفي']])}</div>
+    <div class="grid2">${field('معرّف وحدة البانر - أندرويد', 'appAds.androidBanner', { ltr: true, ph: 'ca-app-pub-1234567890123456/1234567890' })}${field('معرّف وحدة البانر - آيفون', 'appAds.iosBanner', { ltr: true, ph: 'ca-app-pub-1234567890123456/1234567890' })}</div>
+    <div class="hint">لا تضغط على إعلاناتك الحقيقية بنفسك أبدًا فقد يوقف AdMob حسابك.</div>`)}
   ${box('إعلان برعاية (يدوي)', `<p class="lead">إن اتفقت مع جهة تريد الإعلان لديك مباشرة، ضع بياناتها هنا ويظهر في الرئيسية.</p>${field('العنوان', 'promo.title')}${field('النص', 'promo.text')}${field('الصورة', 'promo.img', { type: 'image' })}${field('رابط الإعلان', 'promo.url', { type: 'url' })}`)}`;
 P.social = () => `<h1>منصات التواصل</h1><p class="lead">الروابط التي تظهر في الرئيسية وصفحة «عن القارئ».</p>
   ${box('العناوين', `<div class="grid2">${field('عنوان القسم', 'socialTitle')}${field('الوصف', 'socialSub')}</div>`)}
