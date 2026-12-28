@@ -623,10 +623,10 @@
   "slot": ""
  },
  "promo": {
-  "title": "",
-  "text": "",
-  "img": "",
-  "url": ""
+  "title": "شبكة اسلام ويب الإسلامية المميزة",
+  "text": "نحث علي زيارتها بشكل دائم من المصادر الموثوقة",
+  "img": "img/islamweb-banner-1200x300-my7sxr6h.png",
+  "url": "https://www.islamweb.net"
  },
  "appAds": {
   "enabled": "on",
