@@ -1,0 +1,884 @@
+[
+ {
+  "code": "en",
+  "ar": "الإنجليزية",
+  "native": "English",
+  "ed": "eng-ummmuhammad",
+  "author": "Umm Muhammad",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "en-hk",
+  "ar": "الإنجليزية (هلالي وخان)",
+  "native": "English (Hilali-Khan)",
+  "ed": "eng-muhammadtaqiudd",
+  "author": "Muhammad Taqi Ud Din Al Hilali And Muhammad Muhsin Khan",
+  "dir": "ltr",
+  "src": "tanzil.net"
+ },
+ {
+  "code": "fr",
+  "ar": "الفرنسية",
+  "native": "Français",
+  "ed": "fra-muhammadhamidul",
+  "author": "Muhammad Hamidullah",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "es",
+  "ar": "الإسبانية",
+  "native": "Español",
+  "ed": "spa-muhammadisagarc",
+  "author": "Muhammad Isa Garcia",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "tr",
+  "ar": "التركية",
+  "native": "Türkçe",
+  "ed": "tur-diyanetisleri",
+  "author": "Diyanet Isleri",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "ur",
+  "ar": "الأردية",
+  "native": "اردو",
+  "ed": "urd-fatehmuhammadja",
+  "author": "Fateh Muhammad Jalandhry",
+  "dir": "rtl",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "fa",
+  "ar": "الفارسية",
+  "native": "فارسی",
+  "ed": "fas-mohammadmahdifo",
+  "author": "Mohammad Mahdi Fooladvand",
+  "dir": "rtl",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "ru",
+  "ar": "الروسية",
+  "native": "Русский",
+  "ed": "rus-elmirkuliev",
+  "author": "Elmir Kuliev",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "de",
+  "ar": "الألمانية",
+  "native": "Deutsch",
+  "ed": "deu-frankbubenheima",
+  "author": "Frank Bubenheim And Nadeem Elyas",
+  "dir": "ltr",
+  "src": "https://quranenc.com/check/german_bubenheim/v1.1.0-csv.1"
+ },
+ {
+  "code": "id",
+  "ar": "الإندونيسية",
+  "native": "Bahasa Indonesia",
+  "ed": "ind-indonesianislam",
+  "author": "Indonesian Islamic Affairs Ministry",
+  "dir": "ltr",
+  "src": "https://quranenc.com/check/indonesian_affairs/v1.0.0-csv.1"
+ },
+ {
+  "code": "zh",
+  "ar": "الصينية (المبسطة)",
+  "native": "简体中文",
+  "ed": "zho-majian",
+  "author": "Ma Jian",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "zh-tw",
+  "ar": "الصينية (التقليدية)",
+  "native": "繁體中文",
+  "ed": "zho-majian1",
+  "author": "Ma Jian",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "hi",
+  "ar": "الهندية",
+  "native": "हिन्दी",
+  "ed": "hin-suhelfarooqkhan",
+  "author": "Suhel Farooq Khan And Saifur Rahman Nadwi",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "bn",
+  "ar": "البنغالية",
+  "native": "বাংলা",
+  "ed": "ben-muhiuddinkhan",
+  "author": "Muhiuddin Khan",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "pt",
+  "ar": "البرتغالية",
+  "native": "Português",
+  "ed": "por-samirelhayek",
+  "author": "Samir El Hayek",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "it",
+  "ar": "الإيطالية",
+  "native": "Italiano",
+  "ed": "ita-hamzarobertopic",
+  "author": "Hamza Roberto Piccardo",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "vi",
+  "ar": "الفيتنامية",
+  "native": "Tiếng Việt",
+  "ed": "vie-hassanabdulkari",
+  "author": "Hassan Abdulkarim",
+  "dir": "ltr",
+  "src": ""
+ },
+ {
+  "code": "nl",
+  "ar": "الهولندية",
+  "native": "Nederlands",
+  "ed": "nld-fredleemhuis",
+  "author": "Fred Leemhuis",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "ms",
+  "ar": "الملايوية",
+  "native": "Bahasa Melayu",
+  "ed": "msa-abdullahmuhamma",
+  "author": "Abdullah Muhammad Basmeih",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "sq",
+  "ar": "الألبانية",
+  "native": "Shqip",
+  "ed": "sqi-fetimehdiu",
+  "author": "Feti Mehdiu",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "bs",
+  "ar": "البوسنية",
+  "native": "Bosanski",
+  "ed": "bos-besimkorkut",
+  "author": "Besim Korkut",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "uz",
+  "ar": "الأوزبكية",
+  "native": "Oʻzbekcha",
+  "ed": "uzb-muhammadsodikmu",
+  "author": "Muhammad Sodik Muhammad Yusuf",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "sw",
+  "ar": "السواحيلية",
+  "native": "Kiswahili",
+  "ed": "swa-alimuhsinalbarw",
+  "author": "Ali Muhsin Al Barwani",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "ha",
+  "ar": "الهوسا",
+  "native": "Hausa",
+  "ed": "hau-abubakarmahmoud",
+  "author": "Abubakar Mahmoud Gumi",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "ta",
+  "ar": "التاميلية",
+  "native": "தமிழ்",
+  "ed": "tam-abdulhameedbaqa",
+  "author": "Abdulhameed Baqavi",
+  "dir": "ltr",
+  "src": "https://quranenc.com/check/tamil_baqavi/v1.0.0-csv.1"
+ },
+ {
+  "code": "th",
+  "ar": "التايلاندية",
+  "native": "ไทย",
+  "ed": "tha-kingfahadquranc",
+  "author": "King Fahad Quran Complex",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "pl",
+  "ar": "البولندية",
+  "native": "Polski",
+  "ed": "pol-jozefabielawski",
+  "author": "Jozefa Bielawskiego",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "ko",
+  "ar": "الكورية",
+  "native": "한국어",
+  "ed": "kor-hamidchoi",
+  "author": "Hamid Choi",
+  "dir": "ltr",
+  "src": "https://qurancomplex.gov.sa/"
+ },
+ {
+  "code": "ja",
+  "ar": "اليابانية",
+  "native": "日本語",
+  "ed": "jpn-ryoichimita",
+  "author": "Ryoichi Mita",
+  "dir": "ltr",
+  "src": "https://quranenc.com/check/japanese_meta/v1.0.0-csv.1"
+ },
+ {
+  "code": "ku",
+  "ar": "الكردية (سوراني)",
+  "native": "کوردی",
+  "ed": "kur-burhanmuhammada",
+  "author": "Burhan Muhammad Amin",
+  "dir": "rtl",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "ps",
+  "ar": "البشتو",
+  "native": "پښتو",
+  "ed": "pus-abdulwalikhan",
+  "author": "Abdulwali Khan",
+  "dir": "rtl",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "tg",
+  "ar": "الطاجيكية",
+  "native": "Тоҷикӣ",
+  "ed": "tgk-abdolmohammaday",
+  "author": "Abdolmohammad Ayati",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "kk",
+  "ar": "الكازاخية",
+  "native": "Қазақша",
+  "ed": "kaz-khalifahaltai",
+  "author": "Khalifah Altai",
+  "dir": "ltr",
+  "src": ""
+ },
+ {
+  "code": "az",
+  "ar": "الأذرية",
+  "native": "Azərbaycanca",
+  "ed": "aze-alikhanmusayev",
+  "author": "Alikhan Musayev",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "ml",
+  "ar": "المالايالامية",
+  "native": "മലയാളം",
+  "ed": "mal-abdulhameedmada",
+  "author": "Abdul Hameed Madani And Kunhi Mohammed",
+  "dir": "ltr",
+  "src": "https://qurancomplex.gov.sa/"
+ },
+ {
+  "code": "si",
+  "ar": "السنهالية",
+  "native": "සිංහල",
+  "ed": "sin-naseemismailand",
+  "author": "Naseem Ismail And Masoor Maulana, Kaleel",
+  "dir": "ltr",
+  "src": "https://alquran.cloud/api"
+ },
+ {
+  "code": "am",
+  "ar": "الأمهرية",
+  "native": "አማርኛ",
+  "ed": "amh-muhammedsadiqan",
+  "author": "Muhammed Sadiq And Muhammed Sani Habib",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "so",
+  "ar": "الصومالية",
+  "native": "Soomaali",
+  "ed": "som-abdullahhasanja",
+  "author": "Abdullah Hasan Jacob",
+  "dir": "ltr",
+  "src": "https://quranenc.com/en/browse/somali_yacob"
+ },
+ {
+  "code": "uk",
+  "ar": "الأوكرانية",
+  "native": "Українська",
+  "ed": "ukr-mykhayloyakubov",
+  "author": "Mykhaylo Yakubovych",
+  "dir": "ltr",
+  "src": ""
+ },
+ {
+  "code": "ro",
+  "ar": "الرومانية",
+  "native": "Română",
+  "ed": "ron-georgegrigore",
+  "author": "George Grigore",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "cs",
+  "ar": "التشيكية",
+  "native": "Čeština",
+  "ed": "ces-prekladihrbek",
+  "author": "Preklad I. Hrbek",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "hu",
+  "ar": "المجرية",
+  "native": "Magyar",
+  "ed": "hun-drahmedabdelrah",
+  "author": "Dr. Ahmed Abdel Rahman Okfat Tashaab",
+  "dir": "ltr",
+  "src": "https://archive.org/"
+ },
+ {
+  "code": "sv",
+  "ar": "السويدية",
+  "native": "Svenska",
+  "ed": "swe-knutbernstrom",
+  "author": "Knut Bernstrom",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "da",
+  "ar": "الدنماركية",
+  "native": "Dansk",
+  "ed": "dan-hadiabdollahian",
+  "author": "Hadi Abdollahian",
+  "dir": "ltr",
+  "src": "https://www.alqurantranslation.com/"
+ },
+ {
+  "code": "no",
+  "ar": "النرويجية",
+  "native": "Norsk",
+  "ed": "nor-einarberg",
+  "author": "Einar Berg",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "fi",
+  "ar": "الفنلندية",
+  "native": "Suomi",
+  "ed": "fin-unknown",
+  "author": "Unknown",
+  "dir": "ltr",
+  "src": ""
+ },
+ {
+  "code": "bg",
+  "ar": "البلغارية",
+  "native": "Български",
+  "ed": "bul-tzvetantheophan",
+  "author": "Tzvetan Theophanov",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "hr",
+  "ar": "الكرواتية",
+  "native": "Hrvatski",
+  "ed": "hrv-unknown",
+  "author": "Unknown",
+  "dir": "ltr",
+  "src": "http://donatequran.com/"
+ },
+ {
+  "code": "sr",
+  "ar": "الصربية",
+  "native": "Српски",
+  "ed": "srp-rowwadtranslati",
+  "author": "Rowwad Translation Center Islamhouse",
+  "dir": "ltr",
+  "src": "https://quranenc.com/en/browse/serbian_rwwad"
+ },
+ {
+  "code": "mk",
+  "ar": "المقدونية",
+  "native": "Македонски",
+  "ed": "mkd-macedonianschol",
+  "author": "Macedonian Scholars",
+  "dir": "ltr",
+  "src": "https://quranenc.com/en/browse/macedonian_group"
+ },
+ {
+  "code": "sk",
+  "ar": "السلوفاكية",
+  "native": "Slovenčina",
+  "ed": "slk-hadiabdollahian",
+  "author": "Hadi Abdollahian",
+  "dir": "ltr",
+  "src": "https://www.alqurantranslation.com/"
+ },
+ {
+  "code": "ca",
+  "ar": "الكتالانية",
+  "native": "Català",
+  "ed": "cat-yousseflyoussi",
+  "author": "Youssef Lyoussi",
+  "dir": "ltr",
+  "src": ""
+ },
+ {
+  "code": "he",
+  "ar": "العبرية",
+  "native": "עברית",
+  "ed": "heb-darusalamhousei",
+  "author": "Darusalam House In Jerusalem",
+  "dir": "rtl",
+  "src": "https://quranenc.com/en/browse/hebrew_darussalam"
+ },
+ {
+  "code": "la",
+  "ar": "اللاتينية",
+  "native": "Latina",
+  "ed": "lat-hadiabdollahian",
+  "author": "Hadi Abdollahian",
+  "dir": "ltr",
+  "src": "https://www.alqurantranslation.com/"
+ },
+ {
+  "code": "eo",
+  "ar": "الإسبرانتو",
+  "native": "Esperanto",
+  "ed": "epo-hadiabdollahian",
+  "author": "Hadi Abdollahian",
+  "dir": "ltr",
+  "src": "https://www.alqurantranslation.com/"
+ },
+ {
+  "code": "mt",
+  "ar": "المالطية",
+  "native": "Malti",
+  "ed": "mlt-martinrzammitmu",
+  "author": "Martin R. Zammit, Muhammad El Sadi",
+  "dir": "ltr",
+  "src": "World"
+ },
+ {
+  "code": "fil",
+  "ar": "الفلبينية",
+  "native": "Filipino",
+  "ed": "fil-abdullatifeduar",
+  "author": "Abdullatif Eduardo M. Arceo",
+  "dir": "ltr",
+  "src": "Goodword"
+ },
+ {
+  "code": "jv",
+  "ar": "الجاوية",
+  "native": "Basa Jawa",
+  "ed": "jav-unknown",
+  "author": "Unknown",
+  "dir": "ltr",
+  "src": "https://github.com/hakimrie/alQuran-Translations"
+ },
+ {
+  "code": "my",
+  "ar": "البورمية",
+  "native": "မြန်မာ",
+  "ed": "mya-alinuyin",
+  "author": "Alin U Yin",
+  "dir": "ltr",
+  "src": ""
+ },
+ {
+  "code": "km",
+  "ar": "الخميرية",
+  "native": "ខ្មែរ",
+  "ed": "khm-cambodianmuslim",
+  "author": "Cambodian Muslim Community Development",
+  "dir": "ltr",
+  "src": "https://quranenc.com/check/khmer_cambodia/v1.0.0-csv.1"
+ },
+ {
+  "code": "ne",
+  "ar": "النيبالية",
+  "native": "नेपाली",
+  "ed": "nep-ahlalhadithcent",
+  "author": "Ahl Al Hadith Central Society Of Nepal",
+  "dir": "ltr",
+  "src": ""
+ },
+ {
+  "code": "pa",
+  "ar": "البنجابية",
+  "native": "ਪੰਜਾਬੀ",
+  "ed": "pan-drmuhamadhabibb",
+  "author": "Dr. Muhamad Habib, Bhai Harpreet Singh, Maulana Wahiduddin Khan",
+  "dir": "ltr",
+  "src": "Goodword"
+ },
+ {
+  "code": "mr",
+  "ar": "الماراثية",
+  "native": "मराठी",
+  "ed": "mar-muhammadshafiia",
+  "author": "Muhammad Shafi I Ansari",
+  "dir": "ltr",
+  "src": "Al"
+ },
+ {
+  "code": "gu",
+  "ar": "الغوجاراتية",
+  "native": "ગુજરાતી",
+  "ed": "guj-rabilaalomari",
+  "author": "Rabila Al Omari",
+  "dir": "ltr",
+  "src": "Al"
+ },
+ {
+  "code": "te",
+  "ar": "التيلوغوية",
+  "native": "తెలుగు",
+  "ed": "tel-abdulraheemmoha",
+  "author": "Abdul Raheem Mohammad Moulana",
+  "dir": "ltr",
+  "src": "https://qurancomplex.gov.sa/"
+ },
+ {
+  "code": "kn",
+  "ar": "الكانادا",
+  "native": "ಕನ್ನಡ",
+  "ed": "kan-abdussalamputhi",
+  "author": "Abdussalam Puthige",
+  "dir": "ltr",
+  "src": "http://quraninkannada.com"
+ },
+ {
+  "code": "as",
+  "ar": "الأسامية",
+  "native": "অসমীয়া",
+  "ed": "asm-shaykhrafeequli",
+  "author": "Shaykh Rafeequl Islam Habibur Rahman",
+  "dir": "ltr",
+  "src": "https://quranenc.com/check/assamese_rafeeq/v1.0.0-csv.1"
+ },
+ {
+  "code": "sd",
+  "ar": "السندية",
+  "native": "سنڌي",
+  "ed": "snd-tajmehmoodamrot",
+  "author": "Taj Mehmood Amroti",
+  "dir": "rtl",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "dv",
+  "ar": "الديفهية (المالديف)",
+  "native": "ދިވެހި",
+  "ed": "div-officeofthepres",
+  "author": "Office Of The President Of Maldives",
+  "dir": "rtl",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "ug",
+  "ar": "الأويغورية",
+  "native": "ئۇيغۇرچە",
+  "ed": "uig-muhammadsaleh",
+  "author": "Muhammad Saleh",
+  "dir": "rtl",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "ky",
+  "ar": "القيرغيزية",
+  "native": "Кыргызча",
+  "ed": "kir-shamsaldinhakim",
+  "author": "Shams Al Din Hakimov",
+  "dir": "ltr",
+  "src": "https://qurancomplex.gov.sa/"
+ },
+ {
+  "code": "tt",
+  "ar": "التترية",
+  "native": "Татарча",
+  "ed": "tat-yakubibnnugman",
+  "author": "Yakub Ibn Nugman",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "kmr",
+  "ar": "الكردية (كرمانجي)",
+  "native": "Kurmancî",
+  "ed": "kmr-unknown",
+  "author": "Unknown",
+  "dir": "ltr",
+  "src": "http://www.maktabah.org"
+ },
+ {
+  "code": "prs",
+  "ar": "الدرية",
+  "native": "دری",
+  "ed": "prs-mawlawimuhammad",
+  "author": "Mawlawi Muhammad Anwar Badkhashani",
+  "dir": "rtl",
+  "src": "https://quranenc.com/en/browse/dari_badkhashani"
+ },
+ {
+  "code": "ber",
+  "ar": "الأمازيغية",
+  "native": "Tamazight",
+  "ed": "ber-ramdaneatmansou",
+  "author": "Ramdane At Mansour",
+  "dir": "ltr",
+  "src": "http://tanzil.net"
+ },
+ {
+  "code": "aa",
+  "ar": "العفرية",
+  "native": "Qafar",
+  "ed": "aar-sheikhmahmoudab",
+  "author": "Sheikh Mahmoud Abdel Qader Hamz And Group Of Scholars",
+  "dir": "ltr",
+  "src": "https://qurancomplex.gov.sa/"
+ },
+ {
+  "code": "af",
+  "ar": "الأفريكانية",
+  "native": "Afrikaans",
+  "ed": "afr-imammabaker",
+  "author": "Imam M. A. Baker",
+  "dir": "ltr",
+  "src": "The"
+ },
+ {
+  "code": "ace",
+  "ar": "الأتشيهية",
+  "native": "Bahsa Acèh",
+  "ed": "ace-tgkhmahjiddinju",
+  "author": "Tgk. H. Mahjiddin Jusuf",
+  "dir": "ltr",
+  "src": "https://www.islamic-invitation.com/"
+ },
+ {
+  "code": "bm",
+  "ar": "البمبارية",
+  "native": "Bamanankan",
+  "ed": "bam-deenmuhammad",
+  "author": "Deen Muhammad",
+  "dir": "rtl",
+  "src": ""
+ },
+ {
+  "code": "ny",
+  "ar": "التشيتشوا",
+  "native": "Chichewa",
+  "ed": "nya-alhajiyusufmuha",
+  "author": "Al Haji Yusuf Muhammad Kanyamula",
+  "dir": "ltr",
+  "src": "http://goodwordbooks.com/,"
+ },
+ {
+  "code": "dag",
+  "ar": "الداغبانية",
+  "native": "Dagbani",
+  "ed": "dag-muhammadbabaght",
+  "author": "Muhammad Baba Ghtobo",
+  "dir": "ltr",
+  "src": "https://www.islamic-invitation.com"
+ },
+ {
+  "code": "ff",
+  "ar": "الفولانية",
+  "native": "Fulfulde",
+  "ed": "ful-rowadtranslatio",
+  "author": "Rowad Translation Center And Islamhouse",
+  "dir": "ltr",
+  "src": "https://quranenc.com/en/browse/fulani_rwwad"
+ },
+ {
+  "code": "lg",
+  "ar": "اللوغندية",
+  "native": "Luganda",
+  "ed": "lug-fareeqmusa",
+  "author": "Fareeq Musa",
+  "dir": "ltr",
+  "src": ""
+ },
+ {
+  "code": "ill",
+  "ar": "الإيرانونية",
+  "native": "Iranun",
+  "ed": "ilp-abdulazizgroaal",
+  "author": "Abdul Aziz Gro Aalem Saromintang",
+  "dir": "ltr",
+  "src": "https://www.islamic-invitation.com/"
+ },
+ {
+  "code": "knx",
+  "ar": "الكندايانية",
+  "native": "Kendayan",
+  "ed": "knx-unknown",
+  "author": "Unknown",
+  "dir": "ltr",
+  "src": "https://www.islamic-invitation.com"
+ },
+ {
+  "code": "rw",
+  "ar": "الكينيارواندية",
+  "native": "Ikinyarwanda",
+  "ed": "kin-rmcrwanda",
+  "author": "R. M. C. Rwanda",
+  "dir": "ltr",
+  "src": "https://www.islamic-invitation.com/"
+ },
+ {
+  "code": "rn",
+  "ar": "الكيروندية",
+  "native": "Ikirundi",
+  "ed": "run-sheikhamissirad",
+  "author": "Sheikh Amissi Radjabu Ntamba",
+  "dir": "ltr",
+  "src": "aradjantas@gmail.com"
+ },
+ {
+  "code": "ln",
+  "ar": "اللينغالا",
+  "native": "Lingála",
+  "ed": "lin-zakariyamuhamme",
+  "author": "Zakariya Muhammed Balingongo",
+  "dir": "ltr",
+  "src": "https://quranenc.com/en/browse/lingala_zakaria"
+ },
+ {
+  "code": "luy",
+  "ar": "اللوهيا",
+  "native": "Luluhia",
+  "ed": "luy-mohammadramadha",
+  "author": "Mohammad Ramadhan Sebwa, Ramadhan Hajj Ndeka, Ismail Were, Musa Murasi Salim Kukuya, Yusuf Shiundu Malala, Yahya Wafula Ojwang, Haroon Albert Msah",
+  "dir": "ltr",
+  "src": "https://www.islamic-invitation.com/"
+ },
+ {
+  "code": "mrw",
+  "ar": "المرانو",
+  "native": "Mëranaw",
+  "ed": "mrw-guroalimsaroman",
+  "author": "Guro Alim Saromantang",
+  "dir": "ltr",
+  "src": "http://www.qurandatabase.org"
+ },
+ {
+  "code": "om",
+  "ar": "الأورومية",
+  "native": "Afaan Oromoo",
+  "ed": "orm-ghaliapapurapag",
+  "author": "Ghali Apapur Apaghuna",
+  "dir": "ltr",
+  "src": "https://quranenc.com/check/oromo_ababor/v1.0.0-csv.1"
+ },
+ {
+  "code": "sn",
+  "ar": "الشونا",
+  "native": "chiShona",
+  "ed": "sna-abdullahjmadini",
+  "author": "Abdullah J. M. Adini And Students",
+  "dir": "ltr",
+  "src": "https://www.islamic-invitation.com/"
+ },
+ {
+  "code": "st",
+  "ar": "السوتو",
+  "native": "Sesotho",
+  "ed": "sot-sheikheliaskeke",
+  "author": "Sheikh Elias Keketso Lelia",
+  "dir": "ltr",
+  "src": "Islamic"
+ },
+ {
+  "code": "tw",
+  "ar": "التوي",
+  "native": "Twi",
+  "ed": "twi-sheikhharounism",
+  "author": "Sheikh Haroun Ismaeel",
+  "dir": "ltr",
+  "src": "https://quranenc.com/en/browse/asante_harun"
+ },
+ {
+  "code": "xh",
+  "ar": "الخوسا",
+  "native": "isiXhosa",
+  "ed": "xho-imaamismaaeelng",
+  "author": "Imaam Ismaaeel Ngqoyiyana",
+  "dir": "ltr",
+  "src": "The"
+ },
+ {
+  "code": "yao",
+  "ar": "الياو",
+  "native": "Chiyao",
+  "ed": "yuw-muhammadbinabdu",
+  "author": "Muhammad Bin Abdul Hamid Silika",
+  "dir": "ltr",
+  "src": "https://quranenc.com/en/browse/yaw_silika"
+ },
+ {
+  "code": "yo",
+  "ar": "اليوروبا",
+  "native": "Yorùbá",
+  "ed": "yor-shaykhaburahima",
+  "author": "Shaykh Abu Rahimah Mikael Aykyuni",
+  "dir": "ltr",
+  "src": "https://quranenc.com/check/yoruba_mikail/v1.0.0-csv.1"
+ },
+ {
+  "code": "zu",
+  "ar": "الزولو",
+  "native": "isiZulu",
+  "ed": "zul-iqembulezifundi",
+  "author": "Iqembu Lezifundiswa, Mussa Muhammad Telela , Uthman Mfanafuthi Msomi, Moulana Abdur Rahman Chilipa, Haji Ibrahim Mondli Japhet Mthembu, Moulana Imran Ngcobo, Moulana Eshaaq Osman",
+  "dir": "ltr",
+  "src": "Islamic"
+ }
+]
