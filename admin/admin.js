@@ -215,6 +215,7 @@ P.contact = () => `<h1>التواصل والاقتراحات</h1><p class="lead"
   ${box('وسائل التواصل', `${field('نص ترحيبي', 'contact.intro')}<div class="grid2">${field('البريد الإلكتروني', 'contact.email', { ltr: true, ph: 'name@example.com' })}${field('رقم واتساب', 'contact.whatsapp', { ltr: true, ph: '201001234567', hint: 'بالصيغة الدولية بدون + ولا أصفار (مثال مصر: 201001234567)' })}</div>`)}`;
 
 P.support = () => `<h1>الدعم والإعلانات</h1><p class="lead">تتحكم هنا بصفحة «ادعم الموقع» وبالإعلانات. كل ما تحفظه يظهر في الموقع والتطبيق.</p>
+  ${box('زر التبرع داخل التطبيق', `<p class="lead">يُخفى التبرع في التطبيق افتراضيًا (يحتاج مراجعة سياسات المتجر). بعد قبول التطبيق في Google Play اختر «يظهر» فتظهر روابط التبرع المكتوبة أدناه للمستخدمين عند فتح التطبيق، بدون إعادة بناء. هذا لا يؤثر على موقعك الإلكتروني.</p>${sel('زر التبرع في التطبيق', 'support.appDonate', [['off', 'مخفي'], ['on', 'يظهر']])}`)}
   ${box('نص صفحة الدعم', `${field('العنوان', 'support.title')}${field('النص', 'support.text', { type: 'textarea' })}`)}
   <h2 style="margin:18px 0 6px">روابط التبرع</h2><p class="lead">روابط PayPal أو أي منصة تبرع (يجب أن تبدأ بـ https).</p>
   ${repeater('support.links', { kind: 'slink', addLabel: 'إضافة رابط تبرع', title: (l, i) => `${i + 1}. ${l.t || 'رابط'}`, fields: (p) => `${field('نص الزر', p + '.t')}${field('الرابط', p + '.u', { type: 'url', ph: 'https://paypal.me/...' })}` })}
